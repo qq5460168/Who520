@@ -410,7 +410,6 @@
 ||ppg.viviv.com^
 ||push.gifshow.com^
 ||p1.adkwai.com^
-||passport.kuaishou.com^
 ||g-zt.kwai-pro.com^
 ||p2-lm.adkwai.com^
 ||api2.kwaixiaodian.com^
@@ -604,7 +603,6 @@
 ||h-adashx4yt.ut.taobao.com^
 ||h-adashx4bc.ut.taobao.com^
 ||hybrid.miniapp.taobao.com^
-||trade.taobao.com^
 ||sjarvis.taobao.com^
 ||adashx.m.taobao.com^
 ||tns.simba.taobao.com^
@@ -883,7 +881,6 @@
 ||adver.qq.com^
 ||ag.qq.com^
 ||agstat.html5.qq.com^
-||api.youtu.qq.com^
 ||appchannel.html5.qq.com^
 ||applog.reader.qq.com^
 ||beacon.qq.com^
@@ -1132,7 +1129,6 @@
 ||pns.ximalaya.com^
 ||xuid-server.ximalaya.com^
 ||adse.ximalaya.com^
-||api.verify.mob.com^
 ||mermaid.ximalaya.com^
 ||adsehera.ximalaya.com^
 ||pull.ximalaya.com^
@@ -1308,7 +1304,6 @@
 ||social.pinduoduo.com^
 ||dspsdk.pinduoduo.com^
 ||pds.pinduoduo.com^
-||images.pinduoduo.com^
 ||t-dsp.pinduoduo.com^
 
 ##书旗小说
@@ -1388,7 +1383,6 @@
 ||andes.tech^
 ||keke.cn^
 ||ibreeno.com^
-||oppopay.com^
 ||wanyol.com^
 ||oplustrust.com^
 ||vayol.com^
@@ -2181,7 +2175,6 @@ www.itdog.cn##.rounded-lg
 ||api.myadsget.com^
 ||events-cn.ads.vungle.com^
 ||api.revenuads.com^
-||ir-sdk.dun.163.com^
 ||tk.anythinktech.com^
 ||datk.anythinktech.com^
 ||api-fp-retry-bj.fengkongcloud.com^
@@ -2838,7 +2831,6 @@ www.itdog.cn##.rounded-lg
 ||apps.bytesfield-b.com^
 ||oceanengine.com^
 ||amcn.bytedance.com^
-||api.megvii.com^
 ##Appshare
 ||api.ads66.com^
 ||tradplusad.com^
@@ -2869,7 +2861,6 @@ www.itdog.cn##.rounded-lg
 ||p3.bdxiguaimg.com^
 ||6osurvos.fn.bytedance.net^
 ||microapp.bytedance.com^
-||bdxiguaimg.com^
 ##朴朴买菜
 ||sdk.verification.jiguang.cn^
 ||smartop-sdkapi.jiguang.cn^
