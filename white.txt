@@ -1146,6 +1146,8 @@
 
 #↓ 百度系 ↓
 
+#百度新闻评论
+@@||mo.baidu.com^
 ! 百度地图 Baidu Maps 核心白名单
 @@||api.map.baidu.com^
 @@||map.baidu.com^
