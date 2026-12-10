@@ -1715,7 +1715,6 @@
 ||musicserver.haitangw.cc^
 ||qt.haitangw.net^
 ||nres-adg-static.pstatic.net^
-||tdnsstic1.cn^
 ||gateway.sogou.com^
 ||cstat.g.aaplimg.com^
 ||ynuf.aliapp.org^
