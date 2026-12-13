@@ -3249,3 +3249,322 @@
 @@||dwz.cn^
 @@||c.fa.jd.com^
 @@||na61-na62.wagbridge.advertisement.tanx.com^
+
+
+! ===== AI 判定的疑似误杀规则（金融/教育/政府类）=====
+
+! --- deutsche-bank.de ---
+@@||at.deutsche-bank.de^
+@@||data.alerts.business.deutsche-bank.de^
+@@||data.alerts.deutsche-bank.de^
+@@||data.business.deutsche-bank.de^
+@@||data.dev.business.deutsche-bank.de^
+@@||data.devbusiness.deutsche-bank.de^
+@@||data.devwealth.deutsche-bank.de^
+@@||data.uat.alerts.business.deutsche-bank.de^
+@@||data.uat.alerts.deutsche-bank.de^
+@@||data.uat.business.deutsche-bank.de^
+@@||data.uatbusiness.deutsche-bank.de^
+@@||data.uatwealth.deutsche-bank.de^
+@@||data.wealth.deutsche-bank.de^
+@@||edge.deutsche-bank.de^
+@@||email.alerts.business.deutsche-bank.de^
+@@||email.alerts.deutsche-bank.de^
+@@||email.business.deutsche-bank.de^
+@@||email.dev.business.deutsche-bank.de^
+@@||email.dev.news.deutsche-bank.de^
+@@||email.devbusiness.deutsche-bank.de^
+@@||email.devnews.deutsche-bank.de^
+@@||email.news.deutsche-bank.de^
+@@||email.uat.alerts.business.deutsche-bank.de^
+@@||email.uat.alerts.deutsche-bank.de^
+@@||email.uat.business.deutsche-bank.de^
+@@||email.uat.news.deutsche-bank.de^
+@@||email.uatbusiness.deutsche-bank.de^
+@@||mit.deutsche-bank.de^
+@@||sms.business.deutsche-bank.de^
+! --- postbank.de ---
+@@||at.postbank.de^
+@@||data.alerts.business.postbank.de^
+@@||data.alerts.postbank.de^
+@@||data.business.postbank.de^
+@@||data.uat.business.postbank.de^
+@@||data.uatbusiness.postbank.de^
+@@||edge.postbank.de^
+@@||email.alerts.business.postbank.de^
+@@||email.alerts.postbank.de^
+@@||email.business.postbank.de^
+@@||email.news.postbank.de^
+@@||email.uat.business.postbank.de^
+@@||email.uat.news.postbank.de^
+@@||email.uatbusiness.postbank.de^
+@@||mit.postbank.de^
+@@||sms.business.postbank.de^
+! --- db.com ---
+@@||data.devinvestmentbank.db.com^
+@@||data.notification.investmentbank.db.com^
+@@||data.uatinvestmentbank.db.com^
+@@||email.devinvestmentbank.db.com^
+@@||email.news.investmentbank.db.com^
+@@||email.notification.investmentbank.db.com^
+@@||email.uatinvestmentbank.db.com^
+! --- norisbank.de ---
+@@||at.norisbank.de^
+@@||data.alerts.norisbank.de^
+@@||edge.norisbank.de^
+@@||email.alerts.norisbank.de^
+@@||email.devnews.norisbank.de^
+@@||email.news.norisbank.de^
+! --- openbank.com ---
+@@||data.notification.openbank.com^
+@@||data.updates.openbank.com^
+@@||teal.openbank.com^
+@@||unsubscribe.updates.openbank.com^
+! --- lloydsbank.com ---
+@@||link.lloydsbank.com^
+@@||links.commercialemails.lloydsbank.com^
+@@||links.emails.international.lloydsbank.com^
+@@||links.insurance.lloydsbank.com^
+! --- 53.com ---
+@@||app.commercialbank.53.com^
+@@||app.commercialbanknews.53.com^
+@@||app.governmentbanking.53.com^
+@@||app.healthcarebanking.53.com^
+! --- fmservice.com ---
+@@||dollarbank.fmservice.com^
+@@||fcbanking.fmservice.com^
+@@||firstbank.fmservice.com^
+! --- hellobank.fr ---
+@@||content.prev.connexion.hellobank.fr^
+@@||content.connexion.hellobank.fr^
+@@||content.connexion.monespace.hellobank.fr^
+! --- danskebank.dk ---
+@@||data.servicemail.danskebank.dk^
+@@||p1.danskebank.dk^
+@@||p2.danskebank.dk^
+! --- sparebank1.no ---
+@@||data.uat.test.sparebank1.no^
+@@||web.uat.test.sparebank1.no^
+@@||webapp.uat.test.sparebank1.no^
+! --- caixabank.com ---
+@@||data.accionista.caixabank.com^
+@@||data.dev-ajo.caixabank.com^
+! --- capitalbankgroup.com ---
+@@||cookies.capitalbankgroup.com^
+@@||ready.capitalbankgroup.com^
+! --- dslbank.de ---
+@@||at.dslbank.de^
+@@||mit.dslbank.de^
+! --- devolksbank.nl ---
+@@||swa.devolksbank.nl^
+@@||wa.devolksbank.nl^
+! --- danskebank.ie ---
+@@||p1.danskebank.ie^
+@@||p2.danskebank.ie^
+! --- sberbank.ru ---
+@@||svi.online.sberbank.ru^
+@@||visor.sberbank.ru^
+! --- levelbank.com ---
+@@||alpha.go.levelbank.com^
+@@||prealpha.go.levelbank.com^
+! --- bankofamerica.com ---
+@@||app.merchant.bankofamerica.com^
+@@||bup.bankofamerica.com^
+! --- synchronybank.com ---
+@@||e.synchronybank.com^
+@@||omni.synchronybank.com^
+! --- danskebank.fi ---
+@@||p2.danskebank.fi^
+@@||p1.danskebank.fi^
+! --- bankersalmanac.com ---
+@@||forms.bankersalmanac.com^
+@@||secureforms.bankersalmanac.com^
+! --- wooribank.com ---
+@@||hi.wooribank.com^
+@@||won.wooribank.com^
+! --- fiserv.com ---
+@@||app.go.bankintelligence.fiserv.com^
+@@||info.bankintelligence.fiserv.com^
+! --- keybankcenter.com ---
+@@||go.keybankcenter.com^
+! --- rabobank.nl ---
+@@||da.rabobank.nl^
+! --- livibank.com ---
+@@||app.link.livibank.com^
+! --- probanker.no ---
+@@||ss.probanker.no^
+! --- kfw-entwicklungsbank.de ---
+@@||image.kfw-entwicklungsbank.de^
+! --- outerbanksjeeprentals.com ---
+@@||sscapi.outerbanksjeeprentals.com^
+! --- kfw-ipex-bank.de ---
+@@||image.kfw-ipex-bank.de^
+! --- onet.pl ---
+@@||banki.onet.pl^
+! --- mibank.com ---
+@@||b.mibank.com^
+! --- maquininhasz7bank.com ---
+@@||server.maquininhasz7bank.com^
+! --- provident.bank ---
+@@||test.go.provident.bank^
+! --- openbank.es ---
+@@||data.novedades.openbank.es^
+! --- resursbank.se ---
+@@||images.info.resursbank.se^
+! --- regiobank.nl ---
+@@||swa.regiobank.nl^
+! --- wolterskluwer.com ---
+@@||globalbanking.wolterskluwer.com^
+! --- webank.com ---
+@@||ida.webank.com^
+! --- volksbank-stuttgart.de ---
+@@||dcjm-tms.volksbank-stuttgart.de^
+! --- umpquabank.com ---
+@@||pages.contact.umpquabank.com^
+! --- ulsterbank.ie ---
+@@||nsc.ulsterbank.ie^
+! --- ulsterbank.com ---
+@@||nsc.ulsterbank.com^
+! --- tradabank.com ---
+@@||tradabank.com^
+! --- tidbank.no ---
+@@||info.tidbank.no^
+! --- thaicreditbank.com ---
+@@||ss.thaicreditbank.com^
+! --- tdbank.com ---
+@@||nexus.tdbank.com^
+! --- svb.com ---
+@@||bank.svb.com^
+! --- redbankgreen.com ---
+@@||supporters.redbankgreen.com^
+! --- standardbank.mu ---
+@@||stbg.standardbank.mu^
+! --- standardbank.cd ---
+@@||stbg.standardbank.cd^
+! --- sr-bank.no ---
+@@||webapp.post.sr-bank.no^
+! --- sparebank1oa.no ---
+@@||webapp.epost.sparebank1oa.no^
+! --- southatlantic.bank ---
+@@||relay.southatlantic.bank^
+! --- snsbank.nl ---
+@@||swa.snsbank.nl^
+! --- shinseibank.com ---
+@@||adebis.shinseibank.com^
+! --- sboff.com ---
+@@||stbg.bankonline.sboff.com^
+! --- saxobank.com ---
+@@||omni.cn.saxobank.com^
+! --- santanderbank.fr ---
+@@||santanderbank.fr^
+! --- rhbank.no ---
+@@||webapp.epost.rhbank.no^
+! --- karasserybank.com ---
+@@||karasserybank.com^
+! --- standardbank.com ---
+@@||stbg.standardbank.com^
+! --- islandsbanki.is ---
+@@||unsub.markadsmal.islandsbanki.is^
+! --- hikari-softbank.com ---
+@@||web.hikari-softbank.com^
+! --- iombank.com ---
+@@||nsc.iombank.com^
+! --- citibankonline.com ---
+@@||content22.citibankonline.com^
+! --- chooseumpquabank.com ---
+@@||pages.e.chooseumpquabank.com^
+! --- caixabankpc.com ---
+@@||data.clientes.caixabankpc.com^
+! --- bforbank.com ---
+@@||ctp1.bforbank.com^
+! --- banktoday.de ---
+@@||banktoday.de^
+! --- bankofscotland.de ---
+@@||web.bankofscotland.de^
+! --- bankofhair.eu ---
+@@||hairanalysis.bankofhair.eu^
+! --- bankofhair.de ---
+@@||haaranalyse.bankofhair.de^
+! --- bankofcounty.com ---
+@@||www.bankofcounty.com^
+! --- bankofbotetourt.com ---
+@@||relay.bankofbotetourt.com^
+! --- bankmillennium.pl ---
+@@||cs.bankmillennium.pl^
+! --- banklocal.net ---
+@@||banklocal.net^
+! --- bankingreview.nl ---
+@@||ss.bankingreview.nl^
+! --- bankbridge.ai ---
+@@||bankbridge.ai^
+! --- bangkokbank.com ---
+@@||edge.bangkokbank.com^
+! --- atlanticunionbank.com ---
+@@||information.atlanticunionbank.com^
+! --- asnbank.nl ---
+@@||swa.asnbank.nl^
+! --- aktionaersbank.de ---
+@@||w3.aktionaersbank.de^
+! --- akbank.com ---
+@@||chatbot.akbank.com^
+! --- adpinfo.com ---
+@@||banks.adpinfo.com^
+! --- 9fbank.com ---
+@@||9fbank.com^
+! --- citizensbank.com ---
+@@||agility.citizensbank.com^
+! --- columbiabank.com ---
+@@||pages.connect.columbiabank.com^
+! --- commercebank.com ---
+@@||info.rewards.commercebank.com^
+! --- consorsbank.de ---
+@@||om-ssl.consorsbank.de^
+! --- interbank.pe ---
+@@||unsubscribe.interbank.pe^
+! --- ingbank.pl ---
+@@||content.ingbank.pl^
+! --- inbank.it ---
+@@||data.inbank.it^
+! --- hypobank.ch ---
+@@||d.hypobank.ch^
+! --- hillsbank.com ---
+@@||images.e.hillsbank.com^
+! --- healthbank.io ---
+@@||link.healthbank.io^
+! --- hcob-bank.de ---
+@@||service.hcob-bank.de^
+! --- hausbank-ssk-cuxhaven.de ---
+@@||hausbank-ssk-cuxhaven.de^
+! --- harrisbank.com ---
+@@||csvt002.harrisbank.com^
+! --- hannoversche-volksbank.de ---
+@@||dcjm-tms.hannoversche-volksbank.de^
+! --- isabellabank.com ---
+@@||ssg.isabellabank.com^
+! --- gobankingrates.com ---
+@@||products.gobankingrates.com^
+! --- gestalterbank.de ---
+@@||dcjm-tms.gestalterbank.de^
+! --- genesisbank.com ---
+@@||genesisbank.com^
+! --- freestorefoodbank.org ---
+@@||harbor.freestorefoodbank.org^
+! --- efscle.com ---
+@@||renaultbankdirekt.efscle.com^
+! --- easybank.at ---
+@@||ssdc.easybank.at^
+! --- deutschebank.be ---
+@@||mit.deutschebank.be^
+! --- danskebank.se ---
+@@||p2.danskebank.se^
+! --- danskebank.no ---
+@@||p2.danskebank.no^
+! --- cwbank.com ---
+@@||mdws.cwbank.com^
+! --- consorsbank.fr ---
+@@||consorsbank.fr^
+! --- globalbank.us ---
+@@||globalbank.us^
+! --- zionsbank.com ---
+@@||app.zmail.zionsbank.com^
+
