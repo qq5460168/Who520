@@ -2,8 +2,8 @@
 ! Homepage: https://github.com/qq5460168/me
 
 #喜番短剧
-@@||v4-tube.adukwai.com^$important
-@@||v2-tube.adukwai.com^$important
+@@||v4-tube.adukwai.com^
+@@||v2-tube.adukwai.com^
 #养基宝app登录
 @@||alb-jjexm35p5nv4ven8gt.cn-shenzhen.alb.aliyuncsslb.com^
 #QQ咸鱼界面
@@ -35,7 +35,7 @@
 #deepseek
 @@||static.deepseek.com^
 @@||cdn.deepseek.com^
-#东坡下载 
+#东坡下载
 @@||www.uzzf.com^
 @@||uzzf.com^
 #麦软
@@ -157,7 +157,6 @@
 @@||m.anjuke.com^
 #分类图片接口
 @@||pic6.ajkimg.com^
-# 放行即梦AI
 #灵感封面加载
 @@||p3-heycan-hgt-sign.byteimg.com^
 @@||p6-heycan-hgt-sign.byteimg.com^
@@ -285,7 +284,6 @@
 @@||acts.qidian.com^
 #起点小说公示文章页面布局
 @@||qidian.gtimg.com^
-#起点小说男生网手机网页端特殊功能按钮图片接口
 #起点小说女生网手机页面端书籍分区加载＆书籍封面接口
 @@||imgservices-1252317822.image.myqcloud.com^
 #阅文作家专区官网
@@ -435,8 +433,6 @@
 #> > 大牌餐饮
 @@||sjh.baidu.com^
 #> 斗鱼
-@@||gift.douyucdn.cn^
-@@||msg.douyu.com^
 #> 字节跳动
 @@||haohuo.snssdk.com^
 #555影视
@@ -524,7 +520,6 @@
 @@||www-env.dropbox-dns.com^
 @@||ietheivaicai.com^
 #针对转转App
-@@||app.zhuanzhuan.com^
 #免费公共 DNS 服务器大全
 @@||dns.icoa.cn^
 #丰巢app图片
@@ -547,13 +542,11 @@
 #IP 地址查询
 @@||ipxx.pro^
 ##影视仓小雅误杀
-@@||fs-im-kefu.7moor-fs1.com^
 ##瑞幸
 @@||dualstack-a.apilocate.amap.com^
 #什么值得买浏览记录
 @@||app-api.smzdm.com^
 @@||h5offline.zhuanzhuan.com^
-@@||m.zhuanzhuan.com^
 @@||feconf.zhuanzhuan.com^
 @@||feentry.zhuanzhuan.com^
 @@||sentry.zhuanzhuan.com^
@@ -582,7 +575,6 @@
 #图片加载
 @@||pic*.40017.cn^
 # 放行TapTap
-#AD推荐的游戏介绍加载
 #游戏时间统计
 @@||report.taptapdada.com^
 # 放行小鸡词典官网加载
@@ -815,7 +807,6 @@
 @@||audio.ximalaya.com^
 @@||live.ximalaya.com^
 @@||play.ximalaya.com^
-@@||fdfs.xmcdn.com^
 @@||audio.xmcdn.com^
 @@||vod.xmcdn.com^
 # 图片、静态资源、CDN
@@ -887,7 +878,6 @@
 #饿了么小程序
 @@||waimai-guide.ele.me^
 #饿了么登录
-@@||ipassport.ele.me^
 
 !华为手机
 
@@ -1047,7 +1037,6 @@
 @@||game.heytap.com^
 @@||store.oppomobile.com^
 ! 云服务/备份/同步
-@@||cloud.oppo.com^
 @@||cloud.heytap.com^
 @@||cloud.oneplus.com^
 ! 钱包/支付/欢太
@@ -1101,7 +1090,6 @@
 @@||firebase.googleapis.com^
 @@||google-analytics.com^
 @@||googletagmanager.com^
-@@||googleadservices.com^
 # 一加账号、云服务、同步、备份
 @@||account.oneplus.com^
 # 一加社区与技术支持
@@ -1167,7 +1155,6 @@
 #小惠 生活服务助手
 @@||isite.baidu.com^
 #百度地图接口
-@@||api.map.baidu.com^
 #百度天气图标
 @@||dss0.bdstatic.com^
 #百度支付接口
@@ -1209,7 +1196,6 @@
 #百度手机助手网页版
 @@||ascdn.baidu.com^
 #百度地图街景
-@@||sv.map.baidu.com^
 @@||api.tuisong.baidu.com^
 #百度
 @@||suggestion.baidu.com^
@@ -1239,14 +1225,11 @@
 @@||cpu.baidu.com^
 @@||baijiahao.baidu.com^
 @@||sp1.baidu.com^
-@@||issuecdn.baidupcs.com^
-@@||sofire.baidu.com^
 #输入法云联想
 @@||udpolimenew.baidu.com^
 #输入法灵感语录同步
 @@||mime.baidu.com^
 #百度搜索一个域名,误杀后会进入不了搜索结果
-@@||boxer.baidu.com^
 #百度小程序
 @@||ossapi.baidu.com^
 #百度百科
@@ -1280,7 +1263,7 @@
 @@||f12.baidu.com^
 @@||f11.baidu.com^
 @@||f10.baidu.com^
-#↑ 百度系 ↑ 
+#↑ 百度系 ↑
 
 #快手系
 
@@ -1324,12 +1307,9 @@
 @@||v.youku.com^
 @@||player.youku.com^
 # 账号/登录/会员/支付
-@@||account.youku.com^
-@@||vip.youku.com^
 @@||pay.youku.com^
 @@||sky.vip.youku.com^
 # 应用接口/数据/统计
-@@||api.youku.com^
 @@||m.youku.com^
 @@||data.youku.com^
 # 推送/消息/通知
@@ -1427,7 +1407,6 @@
 #QQ音乐MV播放
 @@||mv6.music.tc.qq.com^
 #腾讯视频网页版无法播放视频
-@@||vm.gtimg.cn^
 #误杀腾讯视频评论图片。
 @@||community.image.video.qpic.cn^
 #有人说是TV端腾讯视频开屏？实测误杀安卓端腾讯视频首页不少视频封面
@@ -1468,20 +1447,14 @@
 #QQ小世界图片
 @@||world.qpic.cn^
 #QQ空间图片加载＆视频加载
-@@||qzs.qq.com^
 #QQ空间说说图片上传接口
-@@||v6.pic.upqzfile.com^
 #QQ链接跳转
-@@||qm.qq.com^
 #QQ日签卡图片加载
-@@||tianshu.gtimg.cn^
 #听歌时长记录
-@@||stat6.y.qq.com^
 #QQ音乐首页
 @@||api.tencentmusic.com^
 @@||y.qq.com^
 #推荐歌曲图片加载
-@@||y.gtimg.cn^
 #活动界面商品加载
 @@||home.m.duiba.com.cn^
 @@||48609.activity-42.m.duiba.com.cn^
@@ -1508,7 +1481,6 @@
 #微视视频封面
 @@||pic640.weishi.qq.com^
 #QQ群在线文档
-@@||pub.idqqimg.com^
 @@||docs.idqqimg.com^
 #> 腾讯
 @@||l.qq.com^
@@ -1551,7 +1523,6 @@
 !腾讯视频图片资源
 @@||puui.qpic.cn^
 !腾讯网图片资源
-@@||inews.gtimg.com^
 #X5内核文档插件下载
 @@||static.res.qq.com^
 #QQ安全中心
@@ -1586,7 +1557,6 @@
 #应用宝
 @@||yybadaccess.3g.qq.com^
 #腾讯视频搜索
-@@||pbaccess.video.qq.com^
 #腾讯手游加速器
 @@||h.trace.qq.com^
 @@||otheve.beacon.qq.com^
@@ -1594,7 +1564,6 @@
 #腾讯游戏登录相关
 @@||ssl.msdk.qq.com^
 #王者一些图片
-@@||img.ssl.msdk.qq.com^
 #> > 应用宝
 @@||sqdd.myapp.com^
 
@@ -1602,7 +1571,6 @@
 
 @@||pacaio.match.qq.com^
 @@||btrace.qq.com^
-@@||c.y.qq.com^
 @@||cdn.ark.qq.com^
 @@||cfg.imtt.qq.com^
 @@||dd.myapp.com^
@@ -1618,7 +1586,6 @@
 @@||szmg.qq.com^
 @@||c.pc.qq.com^
 @@||guanjia.qq.com^
-@@||c.pc.qq.com^
 @@||sqimg.qq.com^
 @@||debugtbs.qq.com^
 @@||3gimg.qq.com^
@@ -1633,7 +1600,6 @@
 @@||work.weixin.qq.com^
 @@||weidian.com^
 @@||qlogo.cn^
-@@||thirdwx.qlogo.cn^
 @@||imgcache.qq.com^
 @@||translator.qq.com^
 @@||appsupport.qq.com^
@@ -1657,7 +1623,6 @@
 #腾讯云实时音视频
 @@||mlvbdc.live.qcloud.com^
 !腾讯系 头像
-@@||qlogo.cn^
 
 # 小米系
 
@@ -1684,7 +1649,6 @@
 @@||activity.browser.intl.miui.com^
 @@||reader.browser.miui.com^
 ## 小米云服务备份
-@@||a0.app.xiaomi.com^
 @@||a0.app.xiaomi.com^
 #小米矫正流量，
 @@||adv.sec.miui.com^
@@ -1727,7 +1691,6 @@
 #MIUI垃圾清理
 @@||flash.sec.intl.miui.com^
 #小米文件下载
-@@||api.airpush.com^
 @@||api.airpush.com^
 @@||api-push.meizu.com^
 @@||f4.market.xiaomi.com^
@@ -1781,12 +1744,10 @@
 @@||file.market.xiaomi.com^
 @@||nileapi.market.xiaomi.com^
 @@||cn.app.chat.xiaomi.net^
-@@||m.video.xiaomi.com^
 @@||metok.sys.miui.com^
 @@||mibi.api.xiaomi.com^
 @@||pdc.micloud.xiaomi.net^
 @@||phonecallapi.micloud.xiaomi.net^
-@@||resolver.msg.xiaomi.net^
 @@||sfsapi.micloud.xiaomi.net^
 #@@||update.miui.com^
 @@||ssl-cdn.static.browser.mi-img.com^
@@ -1796,9 +1757,7 @@
 @@||exp.sug.browser.miui.com^
 @@||*.mi-img.com^
 @@||api.io.mi.com^
-@@||tracker.ai.xiaomi.com^
 @@||*.micloud.xiaomi.net^
-@@||web.vip.miui.com^
 @@||mi-img.com^
 @@||feedback.miui.com^
 @@||connect.rom.miui.com^
@@ -1806,7 +1765,7 @@
 @@||o2o.api.xiaomi.com^
 @@||tvepg.pandora.xiaomi.com^
 
-#爱奇艺系  
+#爱奇艺系
 
 #爱奇艺视频拖动进度条后无法播放
 @@||policy.video.iqiyi.com^
@@ -1897,7 +1856,6 @@
 #抖音直播间购物车和购物车商品图片
 @@||ecombdimg.com^
 #抖音直播间购物车和购物车商品图片
-@@||ecombdimg.com^
 #抖音实名认证校验页面
 @@||lf1-cdn-tos.bytegoofy.com^
 #抖音网页版
@@ -1906,7 +1864,7 @@
 @@||lf3-cdn-tos.bytegoofy.com^
 @@||lf6-cdn-tos.bytegoofy.com^
 #抖音直播购物
-@@||haohuo.jinritemai.com^ 
+@@||haohuo.jinritemai.com^
 @@||tnc11-bjlgy.zijieapi.com^
 #抖音直播
 @@||douyincdn.com^
@@ -1970,8 +1928,6 @@
 @@||s.click.taobao.com^
 @@||h-adashx.ut.taobao.com^
 @@||m.intl.taobao.com^
-@@||m.intl.taobao.com^
-@@||eco.taobao.com^
 @@||audid-api.taobao.com^
 @@||amdcopen.m.taobao.com^
 @@||g.alicdn.com^
@@ -1987,7 +1943,6 @@
 #淘宝授权
 @@||acs4baichuan.m.taobao.com^
 #淘宝菜鸟裹裹
-@@||appdownload.alicdn.com^
 ##菜鸟裹裹
 @@||cainiao-app-logs.cn-zhangjiakou.log.aliyuncs.com^
 @@||na61-na62.wagbridge.alibaba.tanx.com^
@@ -2013,14 +1968,11 @@
 @@||unet.ucweb.com^
 @@||image.uc.cn^
 @@||mos.m.taobao.com^
-@@||s.click.taobao.com^
 @@||uland.taobao.com^
 @@||g.shumafen.cn^
 @@||h5.m.taobao.com^
 @@||ip.taobao.com^
-@@||click.simba.taobao.com^
 !阿里云盘登录需要
-@@||acs.m.taobao.com^
 #阿里图片
 @@||img.alicdn.com^
 #阿里云 CDN 加速用域名
@@ -2065,7 +2017,6 @@
 @@||log5-applog-lf.fqnovel.com^
 @@||reading.snssdk.com^
 @@||log5-applog.fqnovel.com^
-@@||p6-novel.byteimg.com^
 @@||p3-novel-sign.byteimg.com^
 @@||p3-novel.byteimg.com^
 @@||lf3-reading.fqnovelpic.com^
@@ -2075,8 +2026,6 @@
 #番茄小说听书
 @@||*-misc-lf.fqnovel.com^
 @@||*-novelapp.fqnovelvod.com^
-#番茄小说短信登陆
-@@||tnc3-aliec2.snssdk.com^
 #番茄小说网页
 @@||fanqienovel.com^
 #懂车帝
@@ -2100,7 +2049,6 @@
 @@||lf6-cdn2-tos.bytegoofy.com^
 ##豆包
 @@||lf-c-flwb.bytetos.com^
-@@||lf-cdn-tos.bytescm.com^
 @@||mcs.zijieapi.com^
 @@||mon.zijieapi.com^
 @@||abtestvm.bytedance.com^
@@ -2194,7 +2142,7 @@
 @@||r3---sn-a5mlrn7r.googlevideo.com^
 @@||gvt1.com^
 
-#  网易系 
+#  网易系
 
 #网易
 @@||netease.com^
@@ -2400,7 +2348,6 @@
 @@||clientlog*music.163.com^
 @@||clientlog3.music.163.com^
 #网易云api
-@@||api.iplay.163.com^
 ## 163登陆
 @@||dl.reg.163.com^
 #天下手游
@@ -2430,7 +2377,6 @@
 @@||live-trace.bilibili.com^
 @@||g.msn.com^
 !B站弹幕
-@@||broadcastlv.chat.bilibili.com^
 #pilipalax
 @@||mcdn.bilivideo.cn^
 #B直播
@@ -2488,7 +2434,6 @@
 @@||passport.bilibili.com^
 #客户端下载中心
 #UP主主页商品页面加载
-@@||cm.bilibili.com^
 #合集封面
 @@||archive.biliimg.com^
 #BiLiBiLi游戏官网
@@ -2516,12 +2461,10 @@
 #今日头条相关
 @@||p3-sign.toutiaoimg.com^
 @@||mcs.snssdk.com^
-@@||dm.toutiao.com^
 @@||v9-x.toutiaovod.com^
 @@||p9-sign.toutiaoimg.com^
 @@||p26-sign.toutiaoimg.com^
 @@||p6-shortvideo-sign.toutiaoimg.com^
-@@||p3-sign.toutiaoimg.com^
 @@||d.toutiao.com^
 #同时也是懂车帝手机页面端文章顶部内容推荐＆热门推荐＆精彩推荐接口
 @@||m.toutiao.com^
@@ -2548,7 +2491,6 @@
 @@||api2-album.quark.cn^
 @@||pan.quark.cn^
 #手机号码登陆接口＆网页端扫描登陆接口
-@@||uop.quark.cn^
 #拦截后显示「网络异常，请稍后重试。」
 @@||drive-pc.quark.cn^
 @@||drive-h.quark.cn^
@@ -2563,7 +2505,6 @@
 @@||dw-data-channel.quark.cn^
 @@||applog.lc.quark.cn^
 @@||api-album.quark.cn^
-@@||quark.cn^
 ##夸克网盘扫码登陆
 @@||t.uc.cn^
 #夸克浏览器下载插件
@@ -2641,7 +2582,6 @@
 @@||ms.jr.jd.com^
 @@||active.jd.com^
 @@||orbit.jd.com^
-@@||wl.jd.com^
 @@||mapi.m.jd.com^
 @@||union-click.jd.com^
 @@||im-x.jd.com^
@@ -2808,7 +2748,6 @@
 #360杀毒下载接口
 @@||sfdl.360safe.com^
 #360安全浏览器下载接口
-@@||down.360safe.com^
 #360手机浏览器官网
 @@||mse.360.cn^
 #奇元图片资源官网
@@ -2826,9 +2765,7 @@
 @@||scan.call.f.360.cn^
 @@||shouji.360.cn^
 ##360摄像机
-@@||passport.360.cn^
 @@||report.passport.360.cn^
-@@||app.home.360.cn^
 @@||jia.360.cn^
 @@||fastconn-api.iot.360.cn^
 @@||speed.live.360.cn^
@@ -2842,7 +2779,6 @@
 
 #系统判断联网
 !苹果
-@@||captive.apple.com^
 !Windows
 @@||www.msftconnecttest.com^
 !华为
@@ -2870,7 +2806,6 @@
 !国内大站/app
 @@||zkres.myzaker.com^
 @@||adidasapp.api.adidas.com.cn^
-@@||mobile.appchina.com^
 @@||mobile.yangkeduo.com^
 @@||sm.cn^
 @@||statics.itc.cn^
@@ -2880,7 +2815,6 @@
 @@||ctrip.com^
 @@||ip.cn^
 @@||m.video.9ddm.com^
-@@||input.shouji.sogou.com^
 @@||ykimg.com^
 @@||upgrade.ptmi.gitv.tv^
 @@||yun.duiba.com.cn^
@@ -2981,8 +2915,6 @@
 @@||appcloud2.zhihu.com^
 @@||sugar.zhihu.com^
 # 知乎
-@@||appcloud2.zhihu.com^
-@@||sugar.zhihu.com^
 
 #> 其他
 #今日头条≈断网
@@ -3069,7 +3001,6 @@
 @@||play1.heytapimage.com^
 @@||theme.heytapimage.com^
 @@||credit-jfimage-cn.heytapimage.com^
-@@||dm.toutiao.com^
 @@||etl-xlmc-ssl.sandai.net^
 @@||map.bmcx.com^
 @@||d.bmcx.com^
@@ -3109,7 +3040,6 @@
 @@||www1.appcleanermac.com^
 @@||widget.mibbit.com^
 @@||cros-updates-serving.appspot.com^
-@@||puui.qpic.cn^
 @@||ingest.sentry.io^
 @@||zm.sm-tc.cn^
 @@||ms.vipstatic.com^
@@ -3144,14 +3074,10 @@
 @@||play-fe.googleapis.com^
 @@||content-autofill.googleapis.com^
 @@||ssl.gstatic.com^
-@@||www.gstatic.com^
 @@||zhwnlapi.etouch.cn^
 @@||ww12.lanzous.com^
 @@||ww1.lanzous.com^
 @@||www.alidns.com^
-@@||play.googleapis.com^
-@@||nsclick.baidu.com^
-@@||da.mmarket.com^
 @@||wodenongtian.com^
 @@||m.ykimg.com^
 @@||v2.get.sogou.com^
@@ -3160,7 +3086,6 @@
 @@||pull2.91cloud.net^
 @@||static.qiyi.com^
 @@||ecmb.bdimg.com^
-@@||mobile.ximalaya.com^
 @@||share.myfreecams.com^
 @@||loc.map.baidu.com^
 @@||mixer.sina.cn^
@@ -3188,7 +3113,6 @@
 @@||static.iask.cn^
 @@||s1.kskwai.com^
 @@||dc.sigmob.cn^
-@@||tv.2345.com^
 @@||qnmob3.doubanio.com^
 @@||i.ibb.co^
 @@||frodo.douban.com^
@@ -3197,7 +3121,6 @@
 @@||gw.alicdn.com^
 @@||tbm-auth.alicdn.com^
 @@||api.rikka.app^
-@@||duiba.com.cn^
 @@||dxx.wwwtop.top^
 @@||f.51240.com^
 @@||hosts-file.net^
@@ -3228,7 +3151,6 @@
 @@||m.manhuabei.com^
 @@||www.manhuabei.com^
 @@||v3-ppx.ixigua.com^
-@@||worldwide.sogou.com^
 @@||adnmb3.com^
 @@||cnnic.net.cn^
 @@||wappass.baidu.com^
@@ -3249,7 +3171,6 @@
 @@||dwz.cn^
 @@||c.fa.jd.com^
 @@||na61-na62.wagbridge.advertisement.tanx.com^
-
 
 ! ===== AI 判定的疑似误杀规则（金融/教育/政府类）=====
 
@@ -3567,4 +3488,3 @@
 @@||globalbank.us^
 ! --- zionsbank.com ---
 @@||app.zmail.zionsbank.com^
-
