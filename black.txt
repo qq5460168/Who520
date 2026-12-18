@@ -613,9 +613,7 @@
 ||fodder.qq.com^
 ||fusion.qq.com^
 ||fv.gdt.qq.com^
-||gdtimg.com^
 ||growthpic.weishi.qq.com^
-||h.trace.qq.com^
 ||h5.gdt.qq.com^
 ||hd2.3g.qq.com^
 ||hm.l.qq.com^
