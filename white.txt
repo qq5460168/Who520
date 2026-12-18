@@ -2513,8 +2513,6 @@
 @@||ib.snssdk.com^
 @@||ic.snssdk.com^
 @@||is.snssdk.com^
-#东方头条
-@@||dftoutiao.com^
 #今日头条相关
 @@||p3-sign.toutiaoimg.com^
 @@||mcs.snssdk.com^
