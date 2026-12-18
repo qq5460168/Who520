@@ -4,6 +4,217 @@
 ! Expires: 12 Hours
 ! Homepage: http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=WmWX4G6Sk1-J1GwHX3qA13i_1gxIazOK&authKey=5DlhX4GFrjJI%2BHWs4odOSwQL%2F9Kr0yKLOH50a1oQJkKwl0GU88C%2BhvtUoG636WOi&noverify=0&group_code=930869948
 
+! ==WiFiKey-BEGIN== WiFi万能钥匙 去广告 v260612
+||sf3-fe-tos.pglstatp-toutiao.com^
+||api-access.pangolin-sdk-toutiao.com^
+||log.snssdk.com^
+||apps.bytesfield.com^
+||cpro.baidustatic.com^
+||adevent.top^
+||ad.toutiao.com^
+||pgdt.gtimg.cn^
+||api-access.pangolin-sdk-toutiao-b.com^
+||api-access.pangolin-sdk-toutiao1.com^
+||www.pangle.cn^
+||sdklog.zhangyuyidong.cn^
+||apps.bytesfield-b.com^
+||www.adintl.cn^
+||aaxads.com^
+||acm.miaozhen.com^
+||ad.163.com^
+||ad.api.3g.tudou.com^
+||ad.api.3g.youku.com^
+||ad.api.io.mi.com^
+||ad.iqiyi.com^
+||ad.mi.com^
+||ad.sina.com.cn^
+||ad.xiaomi.com^
+||ad.youku.com^
+||ad.zhihu.com^
+||adcolony.cn^
+||adcolony.com^
+||adgeo.163.com^
+||admaster.cn^
+||admaster.com^
+||admaster.com.cn^
+||adnet.163.com^
+||adnxs.com^
+||adplay.tudou.com^
+||ads-twitter.cn^
+||ads-twitter.com^
+||ads.163.com^
+||ads.unity.cn^
+||ads.unity.com^
+||ads.yahoo.com^
+||adsafeprotected.com^
+||adsclick.youku.com^
+||adserver.com^
+||adskeeper.com^
+||adsmogo.cn^
+||adsmogo.com^
+||adsmogo.org^
+||adsrvr.org^
+||adsymptotic.com^
+||adtech.cn^
+||adtech.com^
+||adtech.net^
+||adtechus.com^
+||advertising.cn^
+||amazon-adsystem.com^
+||ap.unity.cn^
+||ap.unity.com^
+||api.ad.xiaomi.com^
+||applovin.com^
+||apx.exelator.com^
+||atdmt.com^
+||bidswitch.net^
+||casalemedia.cn^
+||casalemedia.com^
+||chartboost.cn^
+||chartboost.com^
+||cm.miaozhen.com^
+||contentad.net^
+||contextweb.cn^
+||contextweb.com^
+||criteo.com^
+||dfad.126.net^
+||domob.cn^
+||domob.com.cn^
+||domob.net^
+||doubleclick.net^
+||doubleverify.cn^
+||doubleverify.com^
+||dup.baidustatic.com^
+||e.ad.xiaomi.com^
+||googleadservices.com^
+||googlesyndication.com^
+||greystripe.com^
+||iasds01.com^
+||indexexchange.com^
+||indexww.cn^
+||indexww.com^
+||inmobi.cn^
+||inmobi.com^
+||ironsrc.com^
+||ironsrc.mobi^
+||jumptap.com^
+||jxlog.ksads.com^
+||lijit.com^
+||madhouse.cn^
+||madhouse.com.cn^
+||mgid.com^
+||miaozhen.com^
+||millennialmedia.com^
+||mmad.com^
+||mng-ironsrc.com^
+||moatads.cn^
+||moatads.com^
+||mz.admaster.com.cn^
+||openx.cn^
+||openx.net^
+||openx.org^
+||outbrain.com^
+||ox-d.openx.net^
+||ox-d.serving-sys.com^
+||pangolin-sdk-toutiao-b.com^
+||pangolin-sdk-toutiao.com^
+||pubmatic.asia^
+||pubmatic.cn^
+||pubmatic.com^
+||quantserve.com^
+||revcontent.com^
+||rubicon.cn^
+||rubiconproject.com^
+||scorecardresearch.com^
+||serving-sys.com^
+||sharethrough.com^
+||smaato.com^
+||smaato.net^
+||smartadserver.cn^
+||smartadserver.com^
+||startapp.com^
+||taboola.asia^
+||taboola.cn^
+||taboola.com^
+||tad.tencent.com^
+||tapjoy.cn^
+||tapjoy.com^
+||gdt.qq.com^
+||sdk.e.qq.com^
+||e.qq.com^
+||mi.gdt.qq.com^
+||c2.gdt.qq.com^
+||c3.gdt.qq.com^
+||v2.gdt.qq.com^
+||v2mi.gdt.qq.com^
+||v3.gdt.qq.com^
+||v3mi.gdt.qq.com^
+||win.gdt.qq.com^
+||qzs.gdtimg.com^
+||pgdt.ugdtimg.com^
+||adsmind.ugdtimg.com^
+||union.eff.qq.com^
+||ad.t.qq.com^
+||ads.qq.com^
+||tencentmind.com^
+||log-api.pangolin-sdk-toutiao-b.com^
+||www.csjplatform.com^
+||www.chengzijianzhan.com^
+||www.toutiaopage.com^
+||phoniex.toutiao.com^
+||mon.zijieapi.com^
+||tnc3-aliec2.zijieapi.com^
+||tnc3-alisc1.zijieapi.com^
+||tnc3-bjlgy.zijieapi.com^
+||apps.oceanengine.com^
+||scc.bytedance.com^
+||applog.bytedance.net^
+||cdn-tos-cn.bytedance.net^
+||tosv.bytedance.com^
+||sf1-ttcdn-tos.pstatp.com^
+||sf3-ttcdn-tos.pstatp.com^
+||sf6-ttcdn-tos.pstatp.com^
+||sf1-amtos-cdn.bytesmanager.com^
+||i.snssdk.com^
+||applog.snssdk.com^
+||rtapplog.snssdk.com^
+||rtlog.snssdk.com^
+||toblog.ctobsnssdk.com^
+||success.ctobsnssdk.com^
+||cpro.baidu.com^
+||union.baidu.com^
+||cbjs.baidu.com^
+||pos.baidu.com^
+||eclick.baidu.com^
+||nsclick.baidu.com^
+||fc3tn.baidu.com^
+||eiv.baidu.com^
+||e.baidu.com^
+||click.hm.baidu.com^
+||youmi.cn^
+||youmi.net^
+||pagead2.googlesyndication.com^
+||googleads.g.doubleclick.net^
+||bat.bing.com^
+||df-mic.mob.com^
+||m.668mao.com^
+||www.668mao.com^
+||waipian18.com^
+||nnyy.la^
+||ms.zzx9.cn^
+||www.dsjgtwl.com^
+||www.eajyy.com^
+||www.pianbb.com^
+||tv.qhdaohang.cn^
+||originalrect.top^
+||originalvideoparent.style.top^
+||www.silent-basis.pro^
+||genretrucklooksvalueframe.net^
+||0046fgek.gg^
+||ccrgt.com^
+||qzs.gdtimg.com^$important
+! ==WiFiKey-END==
+
 #360
 !! ====================== 360 广告拦截【保留软件管家 & 软件升级】 ======================
 ! 360广告域名
@@ -29,7 +240,6 @@
 ! 360游戏大厅、推广、软件推荐广告
 ||game.360.cn^
 ! ====== 360壁纸 PC客户端 完整拦截 ======
-||bizhi.360.cn^
 ||wallpaper.apc.360.cn^
 ||huabao.360.cn^
 ||openbox.mobilem.360.cn^
@@ -93,18 +303,15 @@
 ||httpdns.calorietech.com^
 ||dns.weibo.cn^
 ||hd.xiaojukeji.com^
-||httpdns.zybang.com^
 ||serveraddr.service.kugou.com^
 ||tp2p.kg.qq.com^
 ||httpdns.gslb.yy.com^
-||httpdns.meituan.com^
 ||dns2.titannetwork.cn^
 ||loggw.alipaydns.com^
 ||httpdns.bilivideo.com^
 ||dns.wechat.com^
 
 ##哔哩哔哩
-||httpdns.bilivideo.com^
 ||dataflow.biliapi.com^
 ||impression.biligame.com^
 ||jzts.cmpassport.com^
@@ -160,10 +367,8 @@
 ||hubcloud.com.cn^
 ||ichannel.snssdk.com^
 ||vas-hl-x.snssdk.com^
-||applog.snssdk.com^
 ||abtest-ch.snssdk.com^
 ||tv.snssdk.com^
-||toblog.ctobsnssdk.com^
 ||tobapplog.ctobsnssdk.com^
 ||pangolin.snssdk.com/api/ad/*^
 ||ichannel.snssdk.com/check_version*
@@ -181,9 +386,6 @@
 ||extlog.snssdk.com^
 ||gecko-hl.snssdk.com^
 ||gecko-lq.snssdk.com^
-||ug.snssdk.com^
-||extlog.snssdk.com^
-||bds.snssdk.com^
 ||analytics.snssdk.com^
 ||ib.snssdk.com.edgekey.net^
 ||isub.snssdk.com^
@@ -200,8 +402,6 @@
 ||lf9-orange.byteorge.com^
 ||lf3-orange.byteorge.com^
 ||v6-novelapp.fqnovelvod.com^
-||sf6-ttcdn-tos.pstatp.com^
-||sf1-ttcdn-tos.pstatp.com^
 ||ma5-normal-lq.zijieapi.com^
 ||abtest3-misc-lq.zijieapi.com^
 ||mssdk3-normal-lf.zijieapi.com^
@@ -232,12 +432,9 @@
 ||feedback-c.zijieapi.com^
 ||gecko5-lq.zijieapi.com^
 ||vcs.zijieapi.com^
-||tnc3-aliec2.zijieapi.com^
 ||saveu5-normal-lq.zijieapi.com^
 ||log.zijieapi.com^
-||tnc3-alisc1.zijieapi.com^
 ||ma.zijieapi.com^
-||tnc3-bjlgy.zijieapi.com^
 ||bsync3-normal-lq.zijieapi.com^
 ||imapi5-oth-lq.zijieapi.com^
 ||ads5-normal.zijieapi.com^
@@ -253,7 +450,6 @@
 ||errlog.umeng.com^
 ||plbslog.umeng.com^
 ||sec.umeng.com^
-||ulogs.umeng.com^
 ||sss.umeng.com^
 ||audid.umeng.com^
 ||cnlogs.umeng.com^
@@ -278,13 +474,9 @@
 ||oc.umeng.com^
 ||alogs.umeng.com^
 ||alogsus.umeng.com^
-||oc.umeng.com^
 ||ocx.umeng.com^
 ||ouplog.umeng.com^
 ||track.xiachufang.com^
-||oc.umeng.com^
-||ocx.umeng.com^
-||ouplog.umeng.com^
 
 # 头条相关
 ||dm-hl.toutiao.com^
@@ -294,14 +486,9 @@
 ||toutiao-frontier.snssdk.com^
 ||toutiao.jxnews.com.cn^
 ||toutiao.xn--fiqs8s^
-||toutiao-frontier.snssdk.com^
 ||sf3-fe-tos.pglstatp-toutiao.com.queniuuf.com^
-||sf3-fe-tos.pglstatp-toutiao.com^
 ||p26-be-pack-sign.pglstatp-toutiao.com^
 ||ug.pangolin-dsp-toutiao.com^
-||api-access.pangolin-sdk-toutiao-b.com^
-||log-api.pangolin-sdk-toutiao-b.com^
-||api-access.pangolin-sdk-toutiao1.com^
 ||v9-be-pack.pglstatp-toutiao.com^
 ||log-api.pangolin-sdk-toutiao.com^
 ||gromore.pangolin-sdk-toutiao.com^
@@ -313,25 +500,19 @@
 ||p6-be-pack-sign.pglstatp-toutiao.com^
 ||p3-be-pack-sign.pglstatp-toutiao.com^
 ||lf6-ad-union-sdk.pglstatp-toutiao.com^
-||api-access.pangolin-sdk-toutiao.com^
 ||v3-be-pack.pglstatp-toutiao.com^
 ||v5-be-pack.pglstatp-toutiao.com^
 ||sf6-be-pack.pglstatp-toutiao.com^
 ||p9-be-pack-sign.pglstatp-toutiao.com^
 ||ether-pack.pangolin-sdk-toutiao.com^
 ||monsetting.toutiao.com^
-||imp-toutiao-data.37.com.cn^
 ||sf3-be-pack.pglstatp-toutiao.com^
 ||lf9-ad-union-sdk.pglstatp-toutiao.com^
 ||frontier100-toutiao-lf.fqnovel.com^
-||ad.toutiao.com^
 ||zlink.toutiao.com^
 ||open.toutiao.com^
-||pangolin-sdk-toutiao.com^
-||pangolin-sdk-toutiao-b.com^
 ||frontier-toutiao.snssdk.com^
 ||v6-be-pack.pglstatp-toutiao.com^
-||pglstatp-toutiao.com^
 ||pglstatp-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin-dsp-toutiao.com^
@@ -387,10 +568,7 @@
 ||www.sufeinet.com^
 ||yunhyapp.com^
 ||sdkconfig.ad.intl.xiaomi.com^
-||api.installer.xiaomi.com^
 ||diagnosis.ad.xiaomi.com^
-||api.installer.xiaomi.com^
-||ad.mi.com^
 ||ad.intl.xiaomi.com^
 ||tracking.miui.com^
 ||resolver.msg.global.xiaomi.net^
@@ -438,7 +616,6 @@
 ||w2.eckwai.com^
 ||v6-gdvod.kwaicdn.com^
 ||p3.adkwai.com^
-||p1-lm.adkwai.com^
 ||open.kwaizt.com^
 ||v1-lm.adbkwai.com^
 ||open.kuaishouzt.com^
@@ -456,10 +633,7 @@
 ||ulog-sdk.ksapisrv.com^
 ||promotion-partner.kuaishou.com^
 ||ad.v6.kuaishou.cn^
-||open.kuaishouzt.com^
 ||sentry.kuaishou.com^
-||ad.e.kuaishou.com^
-||game.e.kuaishou.com^
 
 # Kugou | 酷狗音乐
 ||adservice.kugou.com^
@@ -629,23 +803,19 @@
 ||musicps.p2p.qq.com^
 ||musicstun.p2p.qq.com^
 ||musicpunch.p2p.qq.com^
-||tp2p.kg.qq.com^
 ||twns.p2ptun.qq.com^
 ||file.daihuo.qq.com^
 ||configsvr.msf.3g.qq.com^
 ||pcm-img.zhls.qq.com^
 ||monitor.music.qq.com^
 ||oth.str.mdt.qq.com^
-||sdk.e.qq.com^
 ||p.l.qq.com^
 ||us.l.qq.com^
 ||up-hl.3g.qq.com^
 ||dns.qq.com^
 ||canvas-cdn.gdt.qq.com^
-||c3.gdt.qq.com^
 ||tangram-config.gdt.qq.com^
 ||isrpt-in.gdt.qq.com^
-||v3.gdt.qq.com^
 ||vv6.video.qq.com^
 ||services.xiangji.qq.com^
 ||xscdn.gdt.qq.com^
@@ -659,7 +829,6 @@
 ||bugly.qq.com^
 ||aexception.bugly.qq.com^
 ||astat.bugly.qq.com^
-||e.qq.com^
 ||httpring.qq.com^
 ||logsdk.qq.com^
 ||api.playlet.qq.com^
@@ -678,17 +847,12 @@
 ||monitor.kg.qq.com^
 ||qqdata.ab.qq.com^
 ||mi-eo.gdt.qq.com^
-||union.eff.qq.com^
-||win.gdt.qq.com^
 ||wxa.wxs.qq.com^
 ||api.iegadp.qq.com^
 ||vch.video.qq.com^
-||configsvr.msf.3g.qq.com^
 ||livep.l.qq.com^
 ||mtrace.qq.com^
 ||prewxacode.wxqcloud.qq.com.cn^
-||mi.gdt.qq.com^
-||v2.gdt.qq.com^
 ||kde.qq.com^
 ||sdkreport.e.qq.com^
 ||vr.gdt.qq.com^
@@ -723,9 +887,7 @@
 ||m.v.qq.com/activity/qqvideo/interact/gift.html^
 ||lives.l.qq.com/livemsg?&ad_type=*^
 ||tab.video.qq.com/tab/GetTabRemoteConfig*^
-||v2mi.gdt.qq.com^
 ||ltscsy.qq.com^
-||kde.qq.com^
 ||data.ab.qq.com^
 ||ug.qbimg.qq.com^
 ||rmpad.imtt.qq.com^
@@ -754,7 +916,6 @@
 ||boss.qzone.qq.com^
 ||c.gdt.qq.com^
 ||c.ssp.qq.com^
-||c2.gdt.qq.com^
 ||canvas.gdt.qq.com^
 ||cas.bugly.qq.com^
 ||cdn.read.html5.qq.com^
@@ -833,7 +994,6 @@
 ||apollo.map.qq.com^
 ||confinfo.map.qq.com^
 ||corssdk.map.qq.com^
-||httpdns.kg.qq.com^
 ||ssp.tencentmusic.com^
 ||adtest.tencentmusic.com^
 ||symphony-1253690380.cos.ap-guangzhou.myqcloud.com^
@@ -904,7 +1064,6 @@
 ||fm.qzone.qq.com^
 ||fodder.qq.com^
 ||fusion.qq.com^
-||gdt.qq.com^
 ||growthpic.weishi.qq.com^
 ||hd2.3g.qq.com^
 ||hm.l.qq.com^
@@ -998,7 +1157,6 @@
 ||xmaterial.tu.qq.com^
 ||android.rqd.qq.com^
 ||nc.gdt.qq.com^
-||aedns.weixin.qq.com^
 ||apd-vodp2pnat.teg.tencent-cloud.net^
 ||report.tencentmusic.com^
 ||ad.tencentmusic.com^
@@ -1072,7 +1230,6 @@
 ||analytics.meituan.net^
 ||data-sdk-uuid-log.d.meituan.net^
 ||data-sdk-uuid-report.dreport.meituan.net^
-||httpdns.meituan.com^
 ||meituanwang.metaaircraftcarrier.com^  
 ||mads.meituan.com^
 
@@ -1113,14 +1270,10 @@
 ||googletraveladservices.com^
 ||adservice.google.com^
 ||ads.google.com^
-||doubleclick.net^
-||googlesyndication.com^
 ||click.googleanalytics.com^
 ||ssl.google-analytics.com^
 ||www.google-analytics.com^
 ||ep1.adtrafficquality.google^
-||pagead2.googlesyndication.com^
-||googleads.g.doubleclick.net^
 ||www.googletagmanager.com^
 
 #喜马拉雅
@@ -1213,9 +1366,6 @@
 ||mobads-logs.baidu.com^
 ||mobads.baidu.com^
 ||adscdn.baidu.com^
-||eiv.baidu.com^
-||pos.baidu.com^
-||cbjs.baidu.com^
 ||crs.baidu.com^
 ||znsv.baidu.com^
 ||afd.baidu.com^
@@ -1225,11 +1375,8 @@
 ||browserkernel.baidu.com^
 ||mshield.baidu.com^
 ||hmma.baidu.com^
-||eclick.baidu.com^
 ||em.baidu.com^
-||dup.baidustatic.com^
 ||ubmcmm.baidustatic.com^
-||cpro.baidustatic.com^
 ||baidu-mipdx.cn.miaozhen.com^
 
 #vivo
@@ -1279,7 +1426,6 @@
 ||appupgrade.vivo.com.cn^
 ||adsdk.vivo.com.cn^
 ||adxlog-adnet.vivo.com.cn^
-||ads-marketing-vivofs.vivo.com.cn^
 ||app-advertise.zhihuishu.com^
 
 #知乎
@@ -1424,7 +1570,6 @@
 ||vortex-win-sandbox.data.microsoft.com^
 ||umwatsonc.events.data.microsoft.com^
 ||kmwatsonc.events.data.microsoft.com^
-||umwatsonc.events.data.microsoft.com^
 
 ##酷喵TV
 ||yk-ssp-ad.cp12.wasu.tv^
@@ -1669,26 +1814,9 @@
 ||9fbank.com^
 ! ===== 网贷站实测：广告投放 / 追踪 =====
 ||shturl.cc/^
-||a0008a.com^
 ||shturl.cc/KeLGxh^
-||zjkxhc7639.com^
-||cuiqowj87687.com^
-||jkcjol27893.com^
-||nkjnvk73290.com^
-||agrantsem.com^
-||agrant.cn^
-||mediav.com^
-||cm.g.doubleclick.net^
 ! ===== 网贷站实测：埋点统计 / 查询导流 =====
-||dn-growing.qbox.me^
-||js.ptengine.cn^
-||collect.ptengine.cn^
-||sadata.yixin.com^
-||program.xinchacha.com^
 ! ===== 51 信用卡系 =====
-||u51.com^
-||51zhangdan.com^
-
 
 #18+不良网站
 
@@ -1709,7 +1837,6 @@
 ||volcfcdndvs*.com^
 ||shturl.cc/MEkHCq14bDEd4x^
 ||hm4onf39cr0b.cc^
-||shturl.c^
 ||shturl.c^
 ||sx-common-all.volcgtm.com^
 ||musicserver.haitangw.cc^
@@ -1982,7 +2109,6 @@
 ||p3.web3cdn.cn^
 ! ===== 博彩弹窗 / 注册落地页（实测带 i_code 推广码） =====
 ||pdaeha.vip^
-||shturl.cc/^
 ||tvnhe5.vip^
 ||so6ttl.vip^
 ||ky77572373.vip^
@@ -2048,10 +2174,6 @@
 ||api.72.chat^
 ||shturl.cc/Z6^
 ||connect.facebook.net^
-||pagead2.googlesyndication.com^
-||googleads.g.doubleclick.net^
-||www.googletagmanager.com^
-||www.google-analytics.com^
 ||cmp.gatekeeperconsent.com^
 ||static.cloudflareinsights.com^
 ! ========== 通用：广告事件上报 / 统计接口（多站共用，实测命中） ==========
@@ -2120,10 +2242,7 @@
 ! 36.je、pic.fast-cdn1.com、pic.vojggi.cn、pic.ksfwni.cn、pic.mmgbaa.cn、img.uyjthen.com、img.tphsck.com 为正文图/缩略图，已确认不拦
 ! ========== 通用追踪（可按需保留，关掉此段不影响上面拦截） ==========
 ||mc.yandex.ru^
-||www.googletagmanager.com^
-||www.google-analytics.com^
 ||stats.g.doubleclick.net^
-||static.cloudflareinsights.com^
 
 #传奇广告
 ||zzztl.com^
@@ -2140,7 +2259,6 @@
 ||vvvtl.com^
 ||www.665tl.com^
 ||665tl.com^
-
 
 #酷安
 ||api2.coolapk.com/v6/feed/detail$replace=/"include_goods_ids":\[.*?]\,"include_goods":\[.*?]\,/ /
@@ -2163,6 +2281,17 @@ www.nite07.com##.hope-c-PJLV-ikSuVsl-css
 www.itdog.cn##.rounded-lg
 
 #其他↓
+||upjav.cc^
+||a.realsrv.com^
+||jhtt.720lu.com^
+||270.ag^
+||www.kqagkeb.yachts^
+||zenzdgkh.orionedg.com^
+||locmodel.com^
+||www.tdmfast.com^
+||get.videoxke.com^
+||stat.bittly.cc^
+||91p789.com^
 ||1pondo.com^
 ||st09.cc^
 ||bloomw6f.pbrzakk.com.cn^
@@ -2171,9 +2300,6 @@ www.itdog.cn##.rounded-lg
 ||k50202.com^
 ||tt.cn^
 ||ad-channel.diwodiwo.xyz^
-||ad.api.3g.youku.com^
-||ad.api.3g.tudou.com^
-||ad.youku.com^
 ||msg.71.am^
 ||dc.letv.com^
 ||ad7.com^
@@ -2182,7 +2308,6 @@ www.itdog.cn##.rounded-lg
 ||gz-data.com^
 ||gzads.com^
 ||ad-sdk.aiclk.com^
-||ads.flurry.com^
 ||www.adsage.cn^
 ||download.adsage.com^
 ||mws.adsage.com^
@@ -2248,7 +2373,6 @@ www.itdog.cn##.rounded-lg
 ||yikanghuitang.cn^
 ||z268.cc^
 ||fans.91selfie.com^
-||track.xiachufang.com^
 ||trackbeat.xiachufang.com^
 ||track.easeus.com^
 ||cc-api-data.adobe.io^
@@ -2330,8 +2454,6 @@ www.itdog.cn##.rounded-lg
 ||mobads-pre-config.cdn.bcebos.com^
 ||render-server.cdn.bcebos.com^
 ||*.retail.n.weimob.com^
-||adsmind.ugdtimg.com^
-||pgdt.ugdtimg.com^
 ||sg.ylhglobal.com^
 ||zt.gifshow.com^
 ||badjs.weixinbridge.com^
@@ -2384,12 +2506,10 @@ www.itdog.cn##.rounded-lg
 ||sdk.beizi.biz^
 ||yktd.m.cn.miaozhen.com^
 ||yoda.kwd.inkuai.com^
-||scc.bytedance.com^
 ||www.bytedance.com^
 ||www.bytedance.com.w.cdngslb.com^
 ||www.bytedance.com.queniurc.com^
 ||rt.applovin.com^
-||apps.oceanengine.com^
 ||dzzt-video.cbread.cn^
 ||ad-static.ssread.cn^
 ||market.wsskj520.cn^
@@ -2399,7 +2519,6 @@ www.itdog.cn##.rounded-lg
 ||new-api.meiqia.com^
 ||aa.birdgesdk.com^
 ||adx-bj.anythinktech.com^
-||qzs.gdtimg.com^
 ||api-p4.yksdks.com^
 ||usr-api.aiclk.com^
 ||sdkcfg.adintl.cn^
@@ -2422,8 +2541,6 @@ www.itdog.cn##.rounded-lg
 ||sdk.markmedia.com.cn^
 ||adservice.sigmob.cn^
 ||api.xahc971.com^
-||image.uczzd.cn^
-||log-sdk.ksapisrv.com^
 ||api-htp.beizi.biz^
 ||lf3-short.bytetos.com^
 ||lf3-analytics.bytescm.com^
@@ -2484,14 +2601,12 @@ www.itdog.cn##.rounded-lg
 ||gw-w.jiaoliuqu.com^
 ||magellan.alimama.com^
 ||down.paperyy.com^
-||stats.g.doubleclick.net^
 ||cdn.wwads.cn^
 ||wwads.cn^
 ||c.cnzz.com^
 ||glores2.taisantech.com^
 ||statics.woozooo.com^
 ||sanme2.taisantech.com^
-||lupic.cdn.bcebos.com^
 ||mssdk-bu.bytedance.com^
 ||ilce.alicdn.com^
 ||kgb-ifs.tanx.com^
@@ -2502,8 +2617,6 @@ www.itdog.cn##.rounded-lg
 ||admore.cps.zaibiao.cn^
 ||ads.oneway.mobi^
 ||de.ad.gameley.com^
-||jp.ad.gameley.com^
-||qcwx.medproad.com^
 ||adtracker.medproad.com^
 ||kfpicimage.xyz^
 ||imagecloub.com^
@@ -2547,7 +2660,6 @@ www.itdog.cn##.rounded-lg
 ||49789c.com^
 ||188555.com^
 ||adui.tg.meitu.com^
-||api.juliangcili.com^
 ||adx-bj-req.anythinktech.com^
 ||cn-api.anythinktech.com^
 ||cn-da.anythinktech.com^
@@ -2557,7 +2669,6 @@ www.itdog.cn##.rounded-lg
 ||download.qidian.com^
 ||adx.zuoyebang.com^
 ||ipinfo.io^
-||qzs.gdtimg.com^
 ||raddus.bayescom.com^
 ||sdkoptedge.chinanetcenter.com^
 ||walle.bayescom.com^
@@ -2566,32 +2677,10 @@ www.itdog.cn##.rounded-lg
 ||ws-keyboard.shouji.sogou.com^
 ||zt-sup.kwd.inkuai.com^
 ||s2s.adjust.com^
-||q.yunduanzi365.cn^  
-||yzgdc.cc^  
-||taoguaji.com^  
 ||rangpurart.com^  
-||qiniu.gdjuwang.com^  
-||qianduoduo.metaaircraftcarrier.com^  
-||proesh.com^  
-||only4gurus.com^  
-||moneyds.cn^  
-||mm03.cc^  
-||last30geng20.top^  
-||kjzb.last30geng389.top^  
-||kandian.wkandian.com^  
-||k999.cc^  
 ||jygj99128.com^  
-||jq-ww.com^  
-||ggzuhao.com^  
-||gamew4.cclakj.cn^  
-||a.tikotkn.com^  
-||830sp.com^  
-||785008.com^  
-||778538.com^  
-||49789c.com^  
 
 # [视频客户端过滤器]
-||ipinfo.io^
 ||picgg.idti.cn^
 ||ad-sdk-config.youdao.com^
 ||ad.cyapi.cn^
@@ -2601,13 +2690,11 @@ www.itdog.cn##.rounded-lg
 ||pd.ads.cn.miaozhen.com^
 ||v26-reading.qznovelvod.com^
 ||v3-reading.qznovelvod.com^
-||tr.byteurl.cn^
 ||match.adsrvr.cn^
 ||t.dentsuchina.cn^
 ||px.ucweb.com^
 ||volctrack.com^
 ||api3-normal-c.amemv.com^
-||sf1-amtos-cdn.bytesmanager.com^
 ||ug-data.mihoyo.com/ads-track/*^
 ||lv-api-sinfonlinea.ulikecam.com/lv/v1/ad/*^
 ||lv-api-sinfonlinea.ulikecam.com^
@@ -2657,10 +2744,8 @@ www.itdog.cn##.rounded-lg
 ##虎扑广告
 ||e-goblin.hupu.com^
 ||vod-license-m.volccdn.com^
-||adash-emas.cn-hangzhou.aliyuncs.com^
 #七猫免费小说
 ||a-remad.qm989.com^
-||mssdk.volces.com^
 #得间
 ||aiclk.com^
 ||adx.ads.heytapmobi.com^
@@ -2675,14 +2760,12 @@ www.itdog.cn##.rounded-lg
 ||s2s.adjust.cn^
 #夏普电视开机广告
 ||flnet.com^
-||miaozhen.com^
 ||qm989.com^
 ||touch-moblie.com^
 ||cn-fp.apitd.net^
 ||dutils.com^
 ||irs03.com^
 ||shuzilm.cn^
-||as.yyymvp.com^
 ||adsdk.idmzj.com^
 ||ugdtimg.com^
 ||microfun.cn^
@@ -2846,7 +2929,6 @@ www.itdog.cn##.rounded-lg
 ||partnerads.ysm.yahoo.com^
 ||adsbdfs.heytapimage.com^
 ||ads3.fingersoft.net^
-||ads-sg.tiktok.com^
 ||dm.kantsuu.com^
 ||dm.video.weibocdn.com^
 ||dm.wo.com.cn^
@@ -2867,9 +2949,7 @@ www.itdog.cn##.rounded-lg
 ||c.ads.rgyun.com^
 ||ads.adfox.ru^
 ||log.mmstat.com^
-||mkt-advertisement.tuhu.cn^
 ||cgicol.amap.com^
-||adsmogo.com^
 ||beizi.biz^
 ||log.avlyun.com^
 ||logapi-and.zhipin.com^
@@ -2938,7 +3018,6 @@ www.itdog.cn##.rounded-lg
 ||metrics5.data.hicloud.com^
 ||metrics5.dt.dbankcloud.ru^
 ##通用规则
-||apps.bytesfield-b.com^
 ||oceanengine.com^
 ||amcn.bytedance.com^
 ##Appshare
@@ -3140,21 +3219,13 @@ www.itdog.cn##.rounded-lg
 
 ! --- Amazon
 ||adtago.s3.amazonaws.com^
-||analyticsengine.s3.amazonaws.com^
-||analytics.s3.amazonaws.com^
-||advice-ads.s3.amazonaws.com^
 ! --- Google Ads
-||pagead2.googlesyndication.com^
-||adservice.google.com^
 ||pagead2.googleadservices.com^
 ||afs.googlesyndication.com^
-||stats.g.doubleclick.net^
 ||ad.doubleclick.net^
-||static.doubleclick.net^
 ||m.doubleclick.net^
 ||mediavisor.doubleclick.net^
 ! --- Adcolony
-||ads30.adcolony.com^
 ||adc3-launch.adcolony.com^
 ||events3alt.adcolony.com^
 ||wd.adcolony.com^
@@ -3164,9 +3235,6 @@ www.itdog.cn##.rounded-lg
 !========= Analytics ==========
 ! --- Google Analytics
 ||analytics.google.com^
-||click.googleanalytics.com^
-||google-analytics.com^
-||ssl.google-analytics.com^
 ! --- Hotjar
 ||adm.hotjar.com^
 ||identify.hotjar.com^
@@ -3212,13 +3280,9 @@ www.itdog.cn##.rounded-lg
 ||pixel.facebook.com^
 ||an.facebook.com^
 ! --- Twitter
-||static.ads-twitter.com^
-||ads-api.twitter.com^
 ! --- LinkedIn
-||ads.linkedin.com^
 ||analytics.pointdrive.linkedin.com^
 ! --- Pinterest
-||ads.pinterest.com^
 ||log.pinterest.com^
 ||analytics.pinterest.com^
 ||trk.pinterest.com^
@@ -3228,62 +3292,41 @@ www.itdog.cn##.rounded-lg
 ! --- YouTube
 ||ads.youtube.com^
 ! --- TikTok
-||ads-api.tiktok.com^
 ||analytics.tiktok.com^
-||ads-sg.tiktok.com^
 ||analytics-sg.tiktok.com^
 ||business-api.tiktok.com^
-||ads.tiktok.com^
 ||log.byteoversea.com^
 
 !============ Mix =============
 ! --- Yahoo
-||ads.yahoo.com^
 ||analytics.yahoo.com^
 ||geo.yahoo.com^
-||udc.yahoo.com^
-||udcm.yahoo.com^
 ||analytics.query.yahoo.com^
-||partnerads.ysm.yahoo.com^
 ||log.fc.yahoo.com^
-||gemini.yahoo.com^
 ||adtech.yahooinc.com^
 ! --- Yandex
 ||extmaps-api.yandex.net^
-||appmetrica.yandex.ru^
 ||adfstat.yandex.ru^
-||metrika.yandex.ru^
 ||offerwall.yandex.net^
 ||adfox.yandex.ru^
 ! --- Unity
 ||auction.unityads.unity3d.com^
-||webview.unityads.unity3d.com^
 ||config.unityads.unity3d.com^
-||adserver.unityads.unity3d.com^
 
 !============ OEMs ============
 ! --- Realme
-||iot-eu-logser.realme.com^
-||iot-logser.realme.com^
-||bdapi-ads.realmemobile.com^
-||bdapi-in-ads.realmemobile.com^
 ! --- Xiaomi
-||api.ad.xiaomi.com^
 ||data.mistat.xiaomi.com^
 ||data.mistat.india.xiaomi.com^
 ||data.mistat.rus.xiaomi.com^
 ||sdkconfig.ad.xiaomi.com^
-||sdkconfig.ad.intl.xiaomi.com^
 ||tracking.rus.miui.com^
 ! --- Oppo
 ||adsfs.oppomobile.com^
 ||adx.ads.oppomobile.com^
-||ck.ads.oppomobile.com^
 ||data.ads.oppomobile.com^
 ! --- Huawei
 ||metrics.data.hicloud.com^
-||metrics2.data.hicloud.com^
-||grs.hicloud.com^
 ||logservice.hicloud.com^
 ||logservice1.hicloud.com^
 ||logbak.hicloud.com^
@@ -3297,10 +3340,4 @@ www.itdog.cn##.rounded-lg
 ||samsung-com.112.2o7.net^
 ||analytics-api.samsunghealthcn.com^
 ! --- Apple
-||iadsdk.apple.com^
-||metrics.icloud.com^
 ||metrics.mzstatic.com^
-||api-adservices.apple.com^
-||books-analytics-events.apple.com^
-||weather-analytics-events.apple.com^
-||notes-analytics-events.apple.com^
