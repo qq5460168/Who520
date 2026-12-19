@@ -3381,6 +3381,42 @@
 ||y8g6.myxuanxuan.com^
 ||ynhskc.yishenwenhua.xyz^
 
+! ==================== 7款App专项（七猫/书旗/番茄；红果·今日头条·CamHi·向日葵解包无广告SDK，本版无规则） ====================
+! 来源: 7款App-AGH去广告规则-去重版（2026-12-19，APK解包提取）；与本文件原有规则重复 15 条已自动剔除
+! ====== 七猫免费小说 (com.kmxs.reader) ======
+! ----- Sigmob（4） -----
+||adxtool.sigmob.cn^$important
+||dc.sigmob.cn^$important
+||rtbcallback.sigmob.cn^$important
+||track.sigmob.cn^$important
+
+! ----- 小米广告/追踪（4） -----
+||sdkconfig.ad.india.xiaomi.com^$important
+||sdkconfig.ad.rus.xiaomi.com^$important
+||tracking.india.miui.com^$important
+||tracking.intl.miui.com^$important
+
+! ----- 其他广告(七猫自有/第三方)（5） -----
+||ad-drs.52qumao.com^$important
+||api.kwaizt.com^$important
+||c.etoolads.cn^$important
+||doublejump.top^$important
+||universe.ad.live^$important
+
+! ====== 书旗小说 (com.shuqi.controller) ======
+! ----- 京东DSP/其他（3） -----
+||dsp-test-x.jd.com^$important
+||jimu.tuia.cn^$important
+||rx.ad.haolints.com^$important
+
+! ====== 番茄免费小说 (com.dragon.read) ======
+! ----- 字节广告(实测)（2） -----
+||brand.oceanengine.com^$important
+||cg.oceanengine.com^$important
+
+! ----- 联盟（1） -----
+||alliance.jinritemai.com^$important
+
 ! ==================== 元素隐藏规则（cosmetic） ====================
 www.itdog.cn##.lantern_left
 www.itdog.cn##.lantern_right
