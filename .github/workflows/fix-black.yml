@@ -1,0 +1,38 @@
+name: fix-black
+on:
+  push:
+    paths:
+      - .github/workflows/fix-black.yml
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: dedupe
+        run: |
+          python3 - <<'PYEOF'
+          p='black.txt'
+          lines=open(p,encoding='utf-8',newline='').read().split('\n')
+          head=lines[:5]
+          drop={'||soul-commercial.soulapp.cn^','||marketing-openapi.soulapp.cn^','||base-growth.soulapp.cn^','||increase-openapi.soulapp.cn^'}
+          out=[]; seen=set(); dup=0; dr=0
+          for l in lines:
+              t=l.strip()
+              if t in drop:
+                  dr+=1; continue
+              if t.startswith('||'):
+                  if t in seen:
+                      dup+=1; continue
+                  seen.add(t)
+              out.append(l)
+          rules=[l.strip() for l in out if l.strip().startswith('||')]
+          ok = out[:5]==head and dr==4 and dup>=1 and sum(1 for l in out if '====' in l)==82 and len(rules)==len(set(rules))
+          print('dup',dup,'drop',dr,'lines',len(out),'rules',len(rules),'ok',ok)
+          assert ok
+          open(p,'w',encoding='utf-8',newline='').write('\n'.join(out))
+          PYEOF
+          git config user.name soul-rule-bot
+          git config user.email soul-rule-bot@users.noreply.github.com
+          git add black.txt && git commit -m "black.txt: 去重 qzs.gdtimg.com；剔除 Soul 增长/活动链路 4 条，保留纯广告位" && git push
