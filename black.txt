@@ -317,6 +317,7 @@
 ||lf9-sf-be-pack-sign.pglstatp-toutiao.com^
 ||lianmengapi.snssdk.com^
 ||log-alibaba-taobao-douyin.cdn.bcebos.com^
+||log-api.oceanengine.com^
 ||log-api.pangolin-sdk-toutiao.com^
 ||log-hl.snssdk.com^
 ||log-tb.isnssdk.com^
@@ -335,6 +336,10 @@
 ||minigame5-normal-hl.zijieapi.com^
 ||minigame5-normal-lq.zijieapi.com^
 ||mon.isnssdk.com^
+||mon.snssdk.com^
+||mon.toutiao.com^
+||mon.toutiaocloud.com^
+||mon.toutiaocloud.net^
 ||monsetting.toutiao.com^
 ||msacsjzzitwgt.space^
 ||mssdk-bu.snssdk.com^
@@ -402,6 +407,7 @@
 ||reading-lq.snssdk.com^
 ||reportlog.dftoutiao.com^
 ||rtlog.isnssdk.com^
+||rtlog.zijieapi.com^
 ||s.toutiao.com^
 ||s3-fe-scm.pglstatp-toutiao.com^
 ||saveu5-normal-lf.zijieapi.com^
@@ -441,6 +447,7 @@
 ||tnc3-bjlgy.zijieapi^
 ||tobapplog.ctobsnssdk.com^
 ||tobapplog.tobsnssdk.com^
+||toblog-alink.ctobsnssdk.com^
 ||toblog.snssdk.com^
 ||toblog.tobsnssdk.com^
 ||toutiao-frontier.snssdk.com^
@@ -1040,6 +1047,7 @@
 ||alogsus.umengcloud.com^
 ||alogus.umeng.com^
 ||applog-perf.uc.cn^
+||aspect-upush.umeng.com^
 ||audid.umeng.com^
 ||cache.gaode.com^
 ||cnlogs.umeng.com^
@@ -1047,6 +1055,8 @@
 ||errlog.umeng.com^
 ||errnewlog.umeng.com^
 ||gjtrack.uc.cn^
+||htls.umeng.com^
+||htls.umengcloud.com^
 ||imp-toutiao-data.37.com.cn^
 ||logs.amap.com^
 ||maps.testing.amap.com^
@@ -1056,6 +1066,11 @@
 ||ouplog.umeng.com^
 ||page.amap.com^
 ||plbslog.umeng.com^
+||pre-aaid.umeng.com^
+||pre-msg.umengcloud.com^
+||pre-ucc.umeng.com^
+||preulogs.umeng.com^
+||pslog.umeng.com^
 ||qchannel03.cn^
 ||resolve.umeng.com^
 ||sdkupgrade.insight.ucweb.com^
@@ -1420,6 +1435,7 @@
 ||api.adserver.jvmai.com^
 ||api.userstyles.org^
 ||apilog.mytvnet.vn^
+||apmplus.hybrid.cn^
 ||apmplus.volces.com^
 ||app.fashalot.com^
 ||app.okstate.com^
@@ -2819,6 +2835,7 @@
 ||6nxdfc.top^
 ||8122888tp.com^
 ||9129666tp.com^
+||a.qchannel03.cn^
 ||alpha.telemetry.microsoft.com^
 ||api-flow.flyme.cn^
 ||app.getsentry.com^
@@ -2833,6 +2850,7 @@
 ||ceuswatcab01.blob.core.windows.net^
 ||ceuswatcab02.blob.core.windows.net^
 ||colonistnobilityheroic.com^
+||d.qchannel03.cn^
 ||dc.services.visualstudio.com^
 ||devs.data.mob.com^
 ||dorangesource.alicdn.com^
@@ -2842,6 +2860,8 @@
 ||eaus2watcab02.blob.core.windows.net^
 ||eu.vortex-win.data.microsoft.com^
 ||fans.91selfie.com^
+||fd.qchannel03.cn^
+||fd2.qchannel03.cn^
 ||fun.360.cn^
 ||g.doubleclick.net^
 ||google-analytics.com^
@@ -2852,6 +2872,7 @@
 ||kmwatsonc.telemetry.microsoft.com^
 ||kn-wk-2.cc^
 ||line1-log.biligame.net^
+||log.qchannel03.cn^
 ||loggw.alipay.com.cn^
 ||minigame.gtimg.cn^
 ||naaifood.cn^
@@ -2876,6 +2897,7 @@
 ||track.uc.cn^
 ||trackbeat.xiachufang.com^
 ||tracker.gitee.com^
+||truth.qchannel03.cn^
 ||us-v10.events.data.microsoft.com^
 ||us.vortex-win.data.microsoft.com^
 ||v10.events.data.microsoft.com^
@@ -2980,10 +3002,13 @@
 ||a.realsrv.com^
 ||aads.shuzilm.cn^
 ||aapl-edge0.qtlcdn.com^
+||abtest.volceapplog.com^
 ||ad-api.morefreegame.com^
+||ad-brand-activity.soulapp.cn^
 ||ad-channel.diwodiwo.xyz^
 ||ad-ggtg-api.37.com.cn^
 ||ad-h5-cdn.soulapp.cn^
+||ad-h5-fe.soulapp-inc.cn^
 ||ad-h5-station-cdn.soulapp.cn^
 ||ad-log-upload-os.hoyoverse.com^
 ||ad-r-t.soulapp-inc.cn^
@@ -2996,6 +3021,7 @@
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
 ||ad.sohu.com^
+||ad.soulapp.cn^
 ||ad7.com^
 ||adeng.lebo.cn^
 ||admin-app.edifier.com^
@@ -3026,6 +3052,7 @@
 ||aig.aigzg.com^
 ||aiyouxi.io^
 ||aizhantj.com^
+||alink.volceapplog.com^
 ||amcn.bytedance.com^
 ||analytics.s3.amazonaws.com^
 ||analytics.woozooo.com^
@@ -3057,6 +3084,7 @@
 ||arm.z74d.com^
 ||asr-server.soulapp.cn^
 ||audd.shuzilm.cn^
+||base-growth.soulapp.cn^
 ||bigdatacloud.net^
 ||bizhi.360.cn^
 ||bloomw6f.pbrzakk.com.cn^
@@ -3129,6 +3157,7 @@
 ||iadsdk.apple.com^
 ||image.csslcloud.net^
 ||ime-store-cdn.gtimg.com^
+||increase-openapi.soulapp.cn^
 ||indivdict.gtimg.com^
 ||indivi-cdn-v6.shouji.sogou.com^
 ||jhtt.720lu.com^
@@ -3152,6 +3181,7 @@
 ||m.360.cn^
 ||ma.pupumall.com^
 ||mapp.360.cn^
+||marketing-openapi.soulapp.cn^
 ||mc.yandex.ru^
 ||mclean.cloud.360safe.com^
 ||media.mobpartner.mobi^
@@ -3202,8 +3232,10 @@
 ||sjmxxwyvg.cc^
 ||so.360.cn^
 ||so6ttl.vip^
+||soul-commercial.soulapp.cn^
 ||spst2.com^
 ||ssl.google-analytics.com^
+||ssp.soulapp.cn^
 ||sstatic1.histats.com^
 ||st09.cc^
 ||stat.bittly.cc^
