@@ -157,7 +157,6 @@
 ||pubmatic.com^
 ||quantserve.com^
 ||qzs.gdtimg.com^
-||qzs.gdtimg.com^
 ||revcontent.com^
 ||rtapplog.snssdk.com^
 ||rtlog.snssdk.com^
@@ -3084,7 +3083,6 @@
 ||arm.z74d.com^
 ||asr-server.soulapp.cn^
 ||audd.shuzilm.cn^
-||base-growth.soulapp.cn^
 ||bigdatacloud.net^
 ||bizhi.360.cn^
 ||bloomw6f.pbrzakk.com.cn^
@@ -3157,7 +3155,6 @@
 ||iadsdk.apple.com^
 ||image.csslcloud.net^
 ||ime-store-cdn.gtimg.com^
-||increase-openapi.soulapp.cn^
 ||indivdict.gtimg.com^
 ||indivi-cdn-v6.shouji.sogou.com^
 ||jhtt.720lu.com^
@@ -3181,7 +3178,6 @@
 ||m.360.cn^
 ||ma.pupumall.com^
 ||mapp.360.cn^
-||marketing-openapi.soulapp.cn^
 ||mc.yandex.ru^
 ||mclean.cloud.360safe.com^
 ||media.mobpartner.mobi^
@@ -3232,7 +3228,6 @@
 ||sjmxxwyvg.cc^
 ||so.360.cn^
 ||so6ttl.vip^
-||soul-commercial.soulapp.cn^
 ||spst2.com^
 ||ssl.google-analytics.com^
 ||ssp.soulapp.cn^
