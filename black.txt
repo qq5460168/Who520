@@ -236,6 +236,7 @@
 ||ads5-normal-lq.zijieapi.com^
 ||ads5-normal.zijieapi.com^
 ||adshare.toutiao.com^
+||alliance.jinritemai.com^
 ||analytics.oceanengine.com^
 ||analytics.pangle-ads.com^
 ||analytics.snssdk.com^
@@ -248,8 +249,10 @@
 ||applog.zijieapi.com^
 ||bcsjcj.nasdaq.com^
 ||bds.snssdk.com^
+||brand.oceanengine.com^
 ||bsccdn.net^
 ||bsync3-normal-lq.zijieapi.com^
+||cg.oceanengine.com^
 ||csjdhxlelvqpa.site^
 ||csjkb.com^
 ||csjplatform.com^
@@ -538,7 +541,6 @@
 ||apd-vodp2pnat.teg.tencent-cloud.net^
 ||api.bugly.qq.com^
 ||api.iegadp.qq.com^
-||api.playlet.qq.com^
 ||apollo.map.qq.com^
 ||appchannel.html5.qq.com^
 ||appicsh.qq.com^
@@ -1084,10 +1086,14 @@
 ||info.mina.xiaoaisound.com^
 ||o2o.api.xiaomi.com^
 ||resolver.msg.global.xiaomi.net^
+||sdkconfig.ad.india.xiaomi.com^
 ||sdkconfig.ad.intl.xiaomi.com^
+||sdkconfig.ad.rus.xiaomi.com^
 ||sdkconfig.ad.xiaomi.com^
 ||stat.youpin.mi.com^
 ||tk.d.mi.com^
+||tracking.india.miui.com^
+||tracking.intl.miui.com^
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
 ||www.sufeinet.com^
@@ -1219,6 +1225,7 @@
 ||ali-p2p.pull.yximgs.com^
 ||api.e.kuaishou.cn^
 ||api.e.kuaishou.com^
+||api.kwaizt.com^
 ||api2.e.kuaishou.com^
 ||api2.kwaixiaodian.com^
 ||bvrwsn.dkwadrat.pl^
@@ -1450,6 +1457,7 @@
 ||dm.video.weibocdn.com^
 ||dm.wo.com.cn^
 ||dns.jd.com^
+||dsp-test-x.jd.com^
 ||dsp-x.jd.com.gslb.qianxun.com^
 ||dsp-x.jd.com^
 ||du.jd.com^
@@ -1737,41 +1745,12 @@
 ||ad-download.hismarttv.com^
 ||ad-imp.hismarttv.com^
 ||adsdk.idmzj.com^
-||api-cloudfalcon.hismarttv.com^
-||api-dynhost.hismarttv.com^
-||api-gps.hismarttv.com^
-||api-shoppingguider.hismarttv.com^
-||api-unisearch.hismarttv.com^
-||api-vidaaasst.hismarttv.com^
-||api.chcatv.hismarttv.com^
-||api.eu.hismarttv.com^
-||api.euro.hismarttv.com^
-||api.globalphone.hismarttv.com^
-||api.higame.hismarttv.com^
-||api.hismarttv.com^
-||api.sa.hismarttv.com^
-||api.us.hismarttv.com^
-||cdn-plugin-sync-upgrade-juui.hismarttv.com^
 ||cn-fp.apitd.net^
-||detect.hismarttv.com^
-||download-juui-plugin.hismarttv.com^
-||download-upgrade.hismarttv.com^
 ||dutils.com^
-||eapi.tymcdn.com^
-||esdk.tymcdn.com^
-||esmapi.dangbei.net^
-||esw.tymcdn.com^
 ||etest.dangcdn.com^
-||eyungameapi.tymcdn.com^
-||eyungamesdk.tymcdn.com^
-||eyungamesw.tymcdn.com^
-||eyunosapi.tymcdn.com^
-||eyunossdk.tymcdn.com^
-||eyunossw.tymcdn.com^
 ||flnet.com^
 ||irs03.com^
 ||microfun.cn^
-||plugin-sync-upgrade-juui.hismarttv.com^
 ||recommender-launcher.hismarttv.com^
 ||shuzilm.cn^
 ||touch-moblie.com^
@@ -1780,11 +1759,6 @@
 ||unified-new-exc.hismarttv.com^
 ||unified-ter.hismarttv.com^
 ||upgrade-adservice.hismarttv.com^
-||upgrade-backup.hismarttv.com^
-||upgrade-juui.hismarttv.com^
-||upgrade-launcher.hismarttv.com^
-||upgrade-update.hismarttv.com^
-||v2-api-channel-launcher.hismarttv.com^
 
 ! ==================== 其他视频平台 ====================
 ||*.04kai.org^
@@ -1925,8 +1899,6 @@
 ||adsmartget.guangtuikeji.com^
 ||adtracker.adfunlink.com^
 ||api-fc.dutils.com^
-||api-zhibo.qtfm.cn^
-||api.liumingye.cn^
 ||appi.qijizuopin.com^
 ||ar2.dcloud.net.cn^
 ||as1.dcloud.net.cn^
@@ -1953,19 +1925,9 @@
 
 ! ==================== 番茄小说 ====================
 ||*.qc.bsccdn.net^
-||*novelapp.fqnovelvod.com^
-||api.fanqiesdk.com^
-||api.fqnovel.com^
-||api3-normal-hl.fqnovel.com^
-||api3-normal-lf.fqnovel.com^
-||api3-normal-lq.fqnovel.com^
-||api5-normal-hl.fqnovel.com^
-||api5-normal-lf.fqnovel.com^
-||api5-normal-lq.fqnovel.com^
 ||clue.oceanengine.com^
 ||frontier100-toutiao-hl.fqnovel.com^
 ||frontier100-toutiao-lf.fqnovel.com^
-||lf3-reading.fqnovelstatic.com^
 ||log0-applog-lq.fqnovel.com^
 ||log3-applog-lq.fqnovel.com^
 ||mon11-misc-lq.fqnovel.com^
@@ -1974,8 +1936,6 @@
 ||qc.bsccdn.net^
 ||rtlog3-applog-lq.fqnovel.com^
 ||rtlog5-applog-lq.fqnovel.com^
-||v6-novelapp-nxyd.fqnovelvod.com^
-||v6-novelapp.fqnovelvod.com^
 ||vemarsdev.com^
 ||zlink.ugsdk.cn^
 
@@ -1985,28 +1945,34 @@
 ||a-qmad.qm989.com^
 ||a-remad.qm989.com^
 ||a6-remad.qm989.com^
-||api-gw.wtzw.com^
-||api-sc.wtzw.com^
-||api.wtzw.com^
+||ad-drs.52qumao.com^
+||adxtool.sigmob.cn^
+||c.etoolads.cn^
 ||cdn-ad.wtzw.com^
 ||cdn-new-ad.wtzw.com^
 ||cgcr.wtzw.com^
+||dc.sigmob.cn^
+||doublejump.top^
 ||drs.wtzw.com^
 ||manual.sensorsdata.cn^
 ||qm-ab.wtzw.com^
 ||qm-data.wtzw.com^
 ||qm989.com^
+||rtbcallback.sigmob.cn^
 ||ssp.maplehaze.cn^
 ||t-qmad.qimao.com^
 ||t-remad.qm989.com^
 ||tracelog-debug.aiclk.com^
+||track.sigmob.cn^
+||universe.ad.live^
 ||update.wtzw.com^
 
 ! ==================== 书旗小说 ====================
 ||ad-test6.sm.cn^
-||api.th.wanzjhb.com^
+||jimu.tuia.cn^
 ||oneapi.alibaba-inc.com^
 ||opehs.tanx.com^
+||rx.ad.haolints.com^
 ||site.u-mob.cn^
 ||terms.alicdn.com^
 
@@ -2062,13 +2028,10 @@
 ||adx.zuoyebang.com^
 ||amsweb-cdn-gz-*.file.myqcloud.com^
 ||androiddownload.damai.cn^
-||api-cn.open.heytapmobi.com^
-||api-e189.21cn.com^
 ||api-fp-retry-bj.fengkongcloud.com^
 ||api-htp.beizi.biz^
 ||api-p1.yksdks.com^
 ||api-p4.yksdks.com^
-||api-share.mob.com^
 ||api.afdback.ppsimg.com^
 ||api.htp.hubcloud.com.cn^
 ||api.hzsanjiaomao.com^
@@ -2077,8 +2040,6 @@
 ||api.myadsget.com^
 ||api.qttunion.com^
 ||api.revenuads.com^
-||api.share.mob.com^
-||api.sm.cn^
 ||api.xahc971.com^
 ||api.yfanads.com^
 ||apihb6.ksapisrv.com^
@@ -2546,7 +2507,6 @@
 ||ali.push.yximgs.com.queniulf.com^
 ||amxcsxj.pl.haohaohao17.xyz^
 ||amxpj.pl.haohaohao17.xyz^
-||api.qishui.com
 ||apk2.jingpengpeixun.xyz^
 ||applog.uc.cn.lan^
 ||arkrecode.ero-labs.website^
@@ -3075,7 +3035,6 @@
 ||api-dc-prod-008.cyou^
 ||api-dc2-prod-02.cyou^
 ||api-dc2-prod-08.cyou^
-||api-ucc.soulapp.cn^
 ||api.72.chat^
 ||api.admange.com^
 ||api.ads66.com^
@@ -3380,42 +3339,6 @@
 ||www.z6tq85dv.com^
 ||y8g6.myxuanxuan.com^
 ||ynhskc.yishenwenhua.xyz^
-
-! ==================== 7款App专项（七猫/书旗/番茄；红果·今日头条·CamHi·向日葵解包无广告SDK，本版无规则） ====================
-! 来源: 7款App-AGH去广告规则-去重版（2026-12-19，APK解包提取）；与本文件原有规则重复 15 条已自动剔除
-! ====== 七猫免费小说 (com.kmxs.reader) ======
-! ----- Sigmob（4） -----
-||adxtool.sigmob.cn^$important
-||dc.sigmob.cn^$important
-||rtbcallback.sigmob.cn^$important
-||track.sigmob.cn^$important
-
-! ----- 小米广告/追踪（4） -----
-||sdkconfig.ad.india.xiaomi.com^$important
-||sdkconfig.ad.rus.xiaomi.com^$important
-||tracking.india.miui.com^$important
-||tracking.intl.miui.com^$important
-
-! ----- 其他广告(七猫自有/第三方)（5） -----
-||ad-drs.52qumao.com^$important
-||api.kwaizt.com^$important
-||c.etoolads.cn^$important
-||doublejump.top^$important
-||universe.ad.live^$important
-
-! ====== 书旗小说 (com.shuqi.controller) ======
-! ----- 京东DSP/其他（3） -----
-||dsp-test-x.jd.com^$important
-||jimu.tuia.cn^$important
-||rx.ad.haolints.com^$important
-
-! ====== 番茄免费小说 (com.dragon.read) ======
-! ----- 字节广告(实测)（2） -----
-||brand.oceanengine.com^$important
-||cg.oceanengine.com^$important
-
-! ----- 联盟（1） -----
-||alliance.jinritemai.com^$important
 
 ! ==================== 元素隐藏规则（cosmetic） ====================
 www.itdog.cn##.lantern_left
