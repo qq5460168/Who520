@@ -1,0 +1,26 @@
+name: remove-aitexts-once
+on:
+  push:
+    paths:
+      - '.github/workflows/black-remove-aitexts.yml'
+permissions:
+  contents: write
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove aitexts rule
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('black.txt')
+          lines = p.read_text(encoding='utf-8').splitlines(keepends=True)
+          out = [l for l in lines if l.strip() != '||aitexts.cn^']
+          print('removed', len(lines) - len(out))
+          p.write_text(''.join(out), encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add black.txt
+          if git diff --cached --quiet; then echo 'no change'; else git commit -m 'black.txt: 移除误杀的 aitexts.cn（中转站）'; git push; fi
