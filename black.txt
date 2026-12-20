@@ -3374,7 +3374,6 @@
 ||deepersk.com.cn^
 ||adv-deepseek.com.cn^
 ||deepseekdc.net^
-||aitexts.cn^
 ||deepseek-nw.com^
 ||deepseekj.com.cn^
 ||deepseek-hh.com.cn^
