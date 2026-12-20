@@ -1,0 +1,33 @@
+name: black-append-once
+on:
+  push:
+    paths:
+      - '.github/workflows/black-append.yml'
+permissions:
+  contents: write
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append rules to black.txt
+        env:
+          BLOCK_B64: "CiEgPT09PT09PT09PT09PT09PT09PT0g5Lu/5YaSL+mSk+mxvOe9keermeaLpuaIqiA9PT09PT09PT09PT09PT09PT09PQohIC0tLSBEZWVwU2VlayDku7/lhpLnq5kgLS0tCnx8ZGVlcHNlZWttby5jb20uY25eCnx8ZGVlcGVyc2suY29tLmNuXgp8fGFkdi1kZWVwc2Vlay5jb20uY25eCnx8ZGVlcHNlZWtkYy5uZXReCnx8YWl0ZXh0cy5jbl4KfHxkZWVwc2Vlay1udy5jb21eCnx8ZGVlcHNlZWtqLmNvbS5jbl4KfHxkZWVwc2Vlay1oaC5jb20uY25eCnx8ZGVlcHNlZWstYWktbjc4NWlvNi5nYW1tYS5zaXRlXgoKISAtLS0g5Zu+5ZCn5bel5YW3566x5Lu/5YaS56uZ5Y+K6Z2e5a6Y5pa55LiL6L296aG1IC0tLQp8fHR1YmFhcHAuY25eCnx8ZXJmZGlhc2wuY29tXgp8fGRicmcudGlhbmppbWVkaWEuY29tXgp8fHRidG9vbC10eC5jb20uY25eCnx8dHViYWdvbmdqdS5jbl4KfHx0YnRvb2xzLm5ldF4KfHx0dWJhdG9vbGJveC5jbl4KfHx0YnRvb2wuaWppbnNoYW4uY29tXgp8fHR1YmF0b29sLnFpbmdtby5uZXReCnx8cXVkb25nZ291LmNvbV4KfHxkb3duemEuY25eCnx8YmVhcjIwLmNvbV4KfHx0c2xjeWguY25eCnx8c3VjYWliYXIuY29tXgp8fG1haXlhZGkuY29tXgp8fDIyNjUuY29tXgp8fGlzaGFvaHVhbmcuY29tXgoKISAtLS0gMzYwIOmdnuWumOaWueS7v+WGkuermeWPiuesrOS4ieaWueS4i+i9vemhtSAtLS0KfHxoZW4zNjAuY29tXgp8fGZlbmdjdi5jbl4KfHxzZW5nZmVuZy5jbl4KfHx3eHh6d3kuY25eCnx8enVpdGllLmNuXgp8fHhpYXphaS56b2wuY29tLmNuXgp8fGFwcC56b2wuY29tLmNuXgoK"
+        run: |
+          python3 - <<'PY'
+          import base64, os
+          from pathlib import Path
+          p = Path('black.txt')
+          s = p.read_text(encoding='utf-8')
+          if 'tubagongju.cn' in s:
+              print('already present')
+              raise SystemExit(0)
+          block = base64.b64decode(os.environ['BLOCK_B64']).decode('utf-8')
+          marker = '! ==================== 元素隐藏规则（cosmetic） ===================='
+          s = s.replace(marker, block + marker, 1)
+          p.write_text(s, encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add black.txt
+          if git diff --cached --quiet; then echo 'no change'; else git commit -m 'Update black.txt: add DeepSeek/Tuba/360 phishing rules'; git push; fi
