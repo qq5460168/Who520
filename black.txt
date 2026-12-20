@@ -3367,6 +3367,47 @@
 ||y8g6.myxuanxuan.com^
 ||ynhskc.yishenwenhua.xyz^
 
+
+! ==================== 仿冒/钓鱼网站拦截 ====================
+! --- DeepSeek 仿冒站 ---
+||deepseekmo.com.cn^
+||deepersk.com.cn^
+||adv-deepseek.com.cn^
+||deepseekdc.net^
+||aitexts.cn^
+||deepseek-nw.com^
+||deepseekj.com.cn^
+||deepseek-hh.com.cn^
+||deepseek-ai-n785io6.gamma.site^
+
+! --- 图吧工具箱仿冒站及非官方下载页 ---
+||tubaapp.cn^
+||erfdiasl.com^
+||dbrg.tianjimedia.com^
+||tbtool-tx.com.cn^
+||tubagongju.cn^
+||tbtools.net^
+||tubatoolbox.cn^
+||tbtool.ijinshan.com^
+||tubatool.qingmo.net^
+||qudonggou.com^
+||downza.cn^
+||bear20.com^
+||tslcyh.cn^
+||sucaibar.com^
+||maiyadi.com^
+||2265.com^
+||ishaohuang.com^
+
+! --- 360 非官方仿冒站及第三方下载页 ---
+||hen360.com^
+||fengcv.cn^
+||sengfeng.cn^
+||wxxzwy.cn^
+||zuitie.cn^
+||xiazai.zol.com.cn^
+||app.zol.com.cn^
+
 ! ==================== 元素隐藏规则（cosmetic） ====================
 www.itdog.cn##.lantern_left
 www.itdog.cn##.lantern_right
