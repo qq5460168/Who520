@@ -3404,8 +3404,7 @@
 ||sengfeng.cn^
 ||wxxzwy.cn^
 ||zuitie.cn^
-||xiazai.zol.com.cn^
-||app.zol.com.cn^
+
 
 ! ==================== 元素隐藏规则（cosmetic） ====================
 www.itdog.cn##.lantern_left
