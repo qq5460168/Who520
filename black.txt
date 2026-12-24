@@ -647,7 +647,6 @@
 ||jqmt.qq.com^
 ||jrlt.beacon.qq.com^
 ||jsapi.html5.qq.com^
-||jsapi.qq.com^
 ||k.ssp.qq.com^
 ||kde.qq.com^
 ||l2.l.qq.com^

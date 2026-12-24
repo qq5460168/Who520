@@ -1566,6 +1566,9 @@
 #王者一些图片
 #> > 应用宝
 @@||sqdd.myapp.com^
+#QQ浏览器小说
+@@||jsapi.qq.com^$important
+
 
 #QQ相关
 
