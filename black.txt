@@ -213,6 +213,7 @@
 ||youmi.cn^
 ||youmi.net^
 ||img01.51y5.net^
+||api-sdk.clickwifi.net^
 
 ! ==================== 字节系（穿山甲/巨量/抖音） ====================
 ||2345api.dftoutiao.com^
@@ -985,6 +986,8 @@
 ||wxs.qq.com^
 ||yybadaccess.3g.qq.com^
 ||zhizi.qq.com^
+||report-online.sh.wxgateway.com^
+||zhiyan.monitor.tencent-cloud.net^
 
 ! ==================== TopOn/AnyThink 聚合广告（海银之家） ====================
 ||adx-cn.anythinktech.com^
@@ -1216,6 +1219,7 @@
 ||w.x.baidu.com^
 ||wangmeng.baidu.com^
 ||www.baifubao.com^
+||jzapi.baidu.com^
 
 ! ==================== 阿里系（阿里妈妈/友盟/UC/高德） ====================
 ||aaid.umeng.com^
@@ -1449,6 +1453,7 @@
 ||recommend-drcn.hms.dbankcloud.cn^
 ||rms-drcn.platform.dbankcloud.cn^
 ||weather-community-drcn.weather.dbankcloud.cn^
+||event-drcn.push.dbankcloud.cn^
 
 ! ==================== OPPO ====================
 ||adsbdfs.heytapimage.com^
@@ -1491,6 +1496,9 @@
 ||img-c.heytapimage.com^
 ||sms.ads.oppomobile.com^
 ||virusinfo-cloudscan-cn.heytapmobi.com^
+||mdp-usertrace-cn.heytapdownload.com^
+||mdp-usertrace-cn.heytapmobi.com^
+||obus-dc20123-cn.heytapmobi.com^
 
 ! ==================== vivo ====================
 ||adlog.vivo.com.cn^
@@ -1934,6 +1942,8 @@
 ||jd.c-ptsp.com.cn^
 ||mapi.m.jd.com^
 ||policy.jd.com^
+||mktm.jd.com^
+||sdkfp.jd.com^
 
 ! ==================== 淘宝/天猫 ====================
 ||adash.m.taobao.com^
@@ -2668,6 +2678,7 @@
 ||tongji.qidian.com^
 ||uedas.qdmm.com^
 ||uedas.qidian.com^
+||upushv6.qidian.com^
 
 ! ==================== 漫画（拷贝/哔咔） ====================
 ||*.retail.n.weimob.com^
@@ -4129,6 +4140,14 @@
 ||xcx.dcad01.com^
 ||xdssp.mediav.com^
 ||yfanads.com^
+||logs-users-report.s3.amazonaws.com^
+||logsdata.cxkfwn.com^
+||p4-ec.ecukwai.com^
+||sdkconfig.tlivedns.com^
+||sdkgen.data.hongboluo.com^
+||sdktt.data.comfylink.com^
+||sdktt.data.tianwenca.com^
+||union-dracoapi.yy.com^
 
 ! ==================== 推送与OTA系统更新 ====================
 ||adiu.amap.com^
@@ -4244,6 +4263,7 @@
 ||videopush.baidu.com^
 ||wap.mpush.qq.com^
 ||wisepush.video.baidu.com^
+||talk.getui.net^
 
 ! ==================== HTTPDNS/DoH 拦截（防绕过） ====================
 ||apidns-js.kwd.inkuai.com^
@@ -4621,6 +4641,7 @@
 ||log-api.huxiu.com^
 ||shence.hupu.com^
 ||stat.dongqiudi.com^
+||stat.izuiyou.com^
 ||stats.qiumibao.com^
 ||webstat.qiumibao.com^
 ||xladapi.izuiyou.com^
@@ -5258,6 +5279,7 @@
 ||zjres-ad.kajicam.com^
 ||zxid-m.mobileservice.cn^
 ||zzhc.vnet.cn^
+||report.gongkaoleida.com^
 
 ! ==================== 图床与CDN资源 ====================
 ||0q0lpa.com^
