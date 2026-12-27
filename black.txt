@@ -4648,6 +4648,10 @@
 
 ! ==================== 其他App专项 ====================
 ||*.anhuyj.cn^
+||thepornlinks.com^
+||pagead2.googlesyndication.com^
+||dalao.net^
+||qedge.top^
 ||*.jjzemoc3ca.top^
 ||*.xqojux.xyz^
 ||0v2zng-t1t1.icu^
